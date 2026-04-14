@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Seeninetsecurity</title>
+
+  <link rel="icon" href="./assets/oslogo.png">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* ===== GLOBAL ===== */
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f7f9fb;
+      color: #000;
+    }
+    
+    .para {
+  margin-bottom: 20px; /* space between paragraphs */
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 24px;
+    }
+
+    /* ===== NAVBAR ===== */
+    .custom-navbar {
+      background: #fff;
+      border-bottom: 1px solid #eaeaea;
+    }
+
+    .custom-navbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+    }
+
+    .custom-logo {
+      font-weight: 800;
+      font-size: 16px;
+      color: #5a3a1a;
+    }
+
+    .custom-nav {
+      display: flex;
+      gap: 36px;
+    }
+
+    .custom-nav a {
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 700;
+      color: #000;
+      position: relative;
+      padding-bottom: 6px;
+      transition: color 0.2s ease;
+    }
+
+    /* Prevent any size changes on active */
+    .custom-nav a.active,
+    .custom-nav a:hover {
+      color: #2e7d32;
+    }
+
+    }
+
+    /* remove click focus shake */
+    .custom-nav a:focus {
+      outline: none;
+    }
+
+    /* ===== PAGE WRAPPER ===== */
+    .page-wrapper {
+      padding-top: 50px;
+      padding-bottom: 90px;
+    }
+
+    /* ===== BANNER ===== */
+    .page-banner {
+      height: 260px;
+      border-radius: 16px;
+      background: url("./images/homepage.png") center / cover no-repeat;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      margin-bottom: 30px;
+    }
+
+    /* ===== SERVICE LINE ===== */
+    .service-line {
+      text-align: center;
+      font-weight: bold;
+      color: #1b5e20;
+      margin-bottom: 45px;
+      font-size: 16px;
+    }
+
+    /* ===== CONTENT GRID ===== */
+    .content-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-bottom: 45px;
+    }
+
+    .content-card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    }
+
+    .content-card h2 {
+      margin-bottom: 15px;
+      color: #2e7d32;
+    }
+
+    .content-card p {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .content-card ul {
+      margin: 15px 0;
+      padding-left: 18px;
+    }
+
+    .highlight {
+      color: #2e7d32;
+      font-weight: bold;
+    }
+
+    /* ===== CONTACT ROW ===== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .contact-card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    }
+
+    .contact-card h2 {
+      color: #5a3a1a;
+      margin-bottom: 12px;
+    }
+
+    .contact-card p {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    /* ===== BUTTON ===== */
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 22px;
+      background: #2e7d32;
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #1b5e20;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .page-wrapper {
+        padding-top: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="custom-navbar">
+    <div class="container">
+      <div class="custom-logo">         </div>
+      <nav class="custom-nav">
+        <a href="./index.html" class="active">@Home</a>
+        <a href="./works.html">@Projects</a>
+        <a href="./about.html">@About Me</a>
+        <a href="./contact.html">@Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE -->
+  <div class="page-wrapper">
+
+    <!-- BANNER -->
+    <div class="container">
+      <div class="page-banner"></div>
+    </div>
+
+    <!-- SERVICE LINE -->
+    <div class="container">
+      <div class="service-line">
+        Firewall | Routing | Switching | Wireless | VPN | Monitoring | Logs
+      </div>
+    </div>
+
+    <!-- WHAT WE DO + WHO WE ARE -->
+    <div class="container">
+      <div class="content-grid">
+        <div class="content-card">
+          <h2>Who i am</h2>
+          <p class="para">
+    I am a Senior Network Engineer specializing in Firewall & Network Security, with hands-on experience in designing, implementing, and managing secure enterprise network infrastructures. I have worked extensively with pfSense, Sophos, Fortinet, and OPNsense firewalls, delivering reliable and scalable solutions across multi-site environments.
+  </p>
+
+  <p class="para">
+    My expertise includes VPN deployment (IPSec, OpenVPN, SSL VPN), high availability configurations, and network performance optimization, ensuring secure and uninterrupted connectivity. I regularly handle complex network troubleshooting, firewall upgrades, and security enhancements, maintaining stability and efficiency in critical environments.
+  </p>
+          <a class="btn" href="works.html">👉 My Case Studies</a>
+        </div>
+
+        <div class="content-card">
+          <h2>I specialize in</h2>
+        
+          <section class="services">
+  <div class="service-item">
+    <h3> Enterprise Firewall Security</h3>
+    <p>Designing and hardening firewall infrastructures using pfSense, Sophos, Fortinet & OPNsense</p>
+  </div>
+
+  <div class="service-item">
+    <h3> Secure VPN Architecture</h3>
+    <p>Implementing IPSec, SSL VPN & OpenVPN for multi-site and remote access environments</p>
+  </div>
+
+  <div class="service-item">
+    <h3> High Availability & Failover</h3>
+    <p>Building resilient HA architectures (CARP, Sync) for zero-downtime operations</p>
+  </div>
+
+  <div class="service-item">
+    <h3> Multi-Site Network Design</h3>
+    <p>Managing and optimizing large-scale, multi-branch enterprise networks</p>
+  </div>
+
+  <div class="service-item">
+    <h3> Advanced Troubleshooting</h3>
+    <p>Resolving complex L2/L3, VPN, and performance issues with high reliability</p>
+  </div>
+</section>
+          
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT ROW -->
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h2>Contact</h2>
+          <p>
+            📞 8940912622 <br />
+            ✉️ seeninet23@gmail.com
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <h2>Location</h2>
+          <p>
+            📍 Bangalore, India
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
+

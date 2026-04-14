@@ -1,0 +1,3555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Works | Seeninetsecurity</title>
+
+  <link rel="icon" href="./assets/oslogo.png">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* ===== GLOBAL ===== */
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f7f9fb;
+      color: #000;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 24px;
+    }
+
+    /* ===== NAVBAR (SAME AS ABOUT) ===== */
+    .custom-navbar {
+      background: #fff;
+      border-bottom: 1px solid #eaeaea;
+    }
+
+    .custom-navbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+    }
+
+    .custom-logo {
+      font-weight: 800;
+      font-size: 16px;
+      color: #5a3a1a;
+    }
+
+    .custom-nav {
+      display: flex;
+      gap: 36px;
+    }
+
+    .custom-nav a {
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 700;
+      color: #000;
+      position: relative;
+      padding-bottom: 6px;
+    }
+
+
+    .custom-nav a:hover,
+    .custom-nav a.active {
+      color: #2e7d32;
+    }
+
+    /* ===== PAGE WRAPPER ===== */
+    .page-wrapper {
+      padding-top: 50px;
+      padding-bottom: 90px;
+    }
+
+    /* ===== BANNER (IMAGE ONLY) ===== */
+    .page-banner {
+      height: 260px;
+      border-radius: 16px;
+      background: url("./images/homepage.png") center / cover no-repeat;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      margin-bottom: 70px;
+    }
+
+    /* ===== CONTENT CARD ===== */
+    .content-card {
+      max-width: 1000px;
+      margin: auto;
+      background: #fff;
+      padding: 50px;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 30px;
+      color: #2e7d32;
+    }
+
+    /* ===== PROJECT GRID ===== */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .project-card {
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+      background: #fff;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .project-card i {
+      font-size: 28px;
+      margin-bottom: 15px;
+      color: #2e7d32;
+    }
+
+    .project-card h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #5a3a1a;
+    }
+
+    .project-card p,
+    .project-card ul {
+      font-size: 14px;
+      color: #333;
+    }
+
+    .project-card ul {
+      padding-left: 18px;
+    }
+
+    /* ===== READ MORE BUTTON ===== */
+    .read-btn {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 10px 16px;
+      background: #2e7d32;
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .read-btn:hover {
+      background: #1b5e20;
+    }
+
+    /* ===== POPUP ===== */
+    .popup-bg {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.55);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      z-index: 9999;
+    }
+
+    .popup {
+      width: 90%;
+      max-width: 700px;
+      background: #fff;
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+      position: relative;
+    }
+
+    .popup h3 {
+      margin-top: 0;
+      color: #2e7d32;
+    }
+
+    .popup p {
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .popup ul {
+      padding-left: 18px;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      border: none;
+      background: #2e7d32;
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .content-card {
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="custom-navbar">
+    <div class="container">
+      <div class="custom-logo">   </div>
+      <nav class="custom-nav">
+        <a href="./index.html">@Home</a>
+        <a href="./works.html" class="active">@Projects</a>
+        <a href="./about.html">@About Me</a>
+        <a href="./contact.html">@Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE -->
+  <div class="page-wrapper">
+
+    <!-- BANNER -->
+    <div class="container">
+      <div class="page-banner"></div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="container">
+      <div class="content-card">
+
+        <h2>PFSENSE/OPNSENSE PROJECTS</h2>
+
+        <div class="project-grid">
+
+          <div class="project-card">
+            <i class="fas fa-user-shield"></i>
+            <h3> 2FA-Based Firewall Admin Access (Multi-Admin)</h3>
+
+<p>
+Secured multi-admin firewall access by implementing centralized authentication using
+<strong>FreeRADIUS with TOTP-based 2FA</strong> integrated with <strong>pfSense</strong>.
+This eliminated shared credentials, enforced strong authentication, and ensured full
+audit visibility without additional licensing costs.
+</p>
+
+<ul>
+  <li>Individual 2FA access for 10 administrators</li>
+  <li>Centralized authentication via FreeRADIUS</li>
+  <li>Role-based admin control with full audit logs</li>
+</ul>
+
+            <button class="read-btn" onclick="openPopup('project1')">Read More</button>
+          </div>
+          
+          
+          
+          <div class="project-card">
+  <i class="fas fa-wifi"></i>
+  <h3> Guest Internet Access Control for Multi-Location Resorts</h3>
+
+  <p>
+  Implemented a centralized <strong>guest Wi-Fi access control solution</strong>
+  using <strong>pfSense Captive Portal</strong> to manage internet usage across
+  <strong>20+ resort locations</strong>. The solution prevented unauthorized access,
+  enabled remote approvals, and eliminated the need for expensive NAC or controllers.
+  </p>
+
+  <ul>
+    <li>Centralized guest Wi-Fi control for 20+ locations</li>
+    <li>Remote approval by a small IT team</li>
+    <li>No NAC, no controllers, no extra hardware</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project2')">Read More</button>
+</div>
+
+          
+
+            
+           <div class="project-card">
+  <i class="fas fa-shield-alt"></i>
+  <h3> MFA-Based Secure Remote Access (OpenVPN + FreeRADIUS)</h3>
+
+  <p>
+  Enabled secure remote access to internal systems by implementing
+  <strong>MFA-protected OpenVPN</strong> integrated with
+  <strong>FreeRADIUS</strong>. The solution replaced password-only VPN
+  access with strong multi-factor authentication while remaining
+  cost-effective and easy to manage.
+  </p>
+
+  <ul>
+    <li>MFA-secured remote VPN access</li>
+    <li>Centralized authentication via FreeRADIUS</li>
+    <li>Enterprise security without high licensing costs</li>
+  </ul>
+
+            <button class="read-btn" onclick="openPopup('project3')">Read More</button>
+          </div>
+          
+          
+          
+          
+          
+
+            
+            <div class="project-card">
+  <i class="fas fa-network-wired"></i>
+  <h3> 24×7 Enterprise Bandwidth Optimization (Multi-WAN)</h3>
+
+  <p>
+  Optimized internet performance for a <strong>24×7 enterprise environment</strong>
+  by implementing a <strong>scheduler-based multi-WAN routing strategy</strong>.
+  The solution ensured stable performance during peak hours while reducing
+  costs by intelligently using broadband during off-peak hours — without
+  adding new ISP links.
+  </p>
+
+  <ul>
+    <li>Stable internet for 1800+ users during peak hours</li>
+    <li>Cost optimization without adding new ISPs</li>
+    <li>Smart multi-WAN routing without VLANs</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project4')">Read More</button>
+</div>
+
+      
+           
+           <div class="project-card">
+  <i class="fas fa-lock"></i>
+  <h3> WireGuard Site-to-Site VPN Deployment</h3>
+
+  <p>
+  Implemented a <strong>secure WireGuard site-to-site VPN</strong>
+  between a main office and branch office to enable
+  <strong>secure server access</strong> and
+  <strong>centralized internet egress</strong>.
+  The solution handled dynamic IPs and unstable ISPs
+  while delivering reliable, encrypted connectivity.
+  </p>
+
+  <ul>
+    <li>Secure branch-to-HQ connectivity</li>
+    <li>Centralized internet routing via HQ</li>
+    <li>Resilient VPN with dynamic IP support</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project5')">Read More</button>
+</div>
+
+           
+     
+            
+           <div class="project-card">
+  <i class="fas fa-server"></i>
+  <h3> High Availability Firewall Cluster (CARP)</h3>
+
+  <p>
+  Designed and implemented a <strong>high-availability pfSense firewall cluster</strong>
+  using <strong>CARP</strong> to deliver
+  <strong>zero-downtime network operations</strong>.
+  The solution ensured seamless failover, synchronized firewall states,
+  and uninterrupted access using a single gateway IP.
+  </p>
+
+  <ul>
+    <li>Zero-downtime firewall failover</li>
+    <li>Single gateway IP for all users</li>
+    <li>Fully synchronized HA firewall cluster</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project6')">Read More</button>
+</div>
+
+           
+        
+     
+           <div class="project-card">
+  <i class="fas fa-network-wired"></i>
+  <h3> QoS – HFSC Bandwidth Control (pfSense)</h3>
+
+  <p>
+  Implemented <strong>HFSC-based QoS traffic shaping</strong> on pfSense
+  to efficiently manage a <strong>300 Mbps internet link</strong> shared by
+  <strong>100 users</strong>.
+  The solution ensured fair bandwidth usage, guaranteed performance
+  for critical teams, and eliminated bandwidth abuse without adding ISP cost.
+  </p>
+
+  <ul>
+    <li>Guaranteed bandwidth for critical teams</li>
+    <li>Fair sharing across all departments</li>
+    <li>No additional ISP or bandwidth cost</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project7')">Read More</button>
+</div>
+
+    
+          
+        
+
+      </div>
+    </div>
+    
+  </div>
+
+  
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+
+ <div class="container">
+      <div class="content-card">
+
+        <h2> FORTINET PROJECTS </h2>
+
+        <div class="project-grid">  
+
+
+
+
+
+<div class="project-card">
+          
+  <i class="fas fa-project-diagram"></i>
+  <h3> SD-WAN Bandwidth Control & ISP Instability Handling</h3>
+
+  <p>
+  Designed and implemented a <strong>FortiGate SD-WAN solution</strong>
+  for a <strong>200-user environment</strong> using dual
+  <strong>500 Mbps broadband ISPs</strong>.
+  The solution eliminated internet downtime, automated failover,
+  and optimized bandwidth usage across departments
+  — without migrating to costly leased lines.
+  </p>
+
+  <ul>
+    <li>Automatic failover for unstable ISPs</li>
+    <li>Department-wise bandwidth prioritization</li>
+    <li>No leased line or additional ISP cost</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project8')">Read More</button>
+</div>
+
+
+
+
+          
+  <div class="project-card">
+  <i class="fas fa-fire"></i>
+
+  <h3> High Availability Firewall (FortiGate)</h3>
+
+  <p>
+  Business-critical internet protection using
+  <strong>FortiGate Active–Passive HA</strong>
+  to ensure zero downtime for ERP, email, and cloud services.
+  </p>
+
+  <ul>
+    <li>Zero internet downtime</li>
+    <li>Automatic firewall failover</li>
+    <li>Uninterrupted business applications</li>
+  </ul>
+  <button class="read-btn" onclick="openPopup('project9')">Read More</button>
+</div>
+
+    
+
+<div class="project-card">
+  <i class="fas fa-network-wired"></i>
+
+  <h3> Secure Department-Wise Network Segmentation (Fortinet)</h3>
+
+  <p>
+    Secure VLAN-based network design using <strong>Fortinet</strong>
+    to isolate departments and provide a fully separated
+    <strong>Guest WiFi</strong> without adding new hardware.
+  </p>
+
+  <ul>
+    <li>Department-wise VLAN isolation</li>
+    <li>Fully isolated Guest WiFi</li>
+    <li>Centralized control via FortiGate</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project10')">Read More</button>
+</div>
+
+
+<div class="project-card">
+  <i class="fas fa-link"></i>
+
+  <h3> Secure Branch Connectivity Using IPsec VPN (Fortinet)</h3>
+
+  <p>
+    Secure site-to-site connectivity between Head Office and Branch
+    using <strong>FortiGate IPsec VPN</strong>,
+    ensuring encrypted access to internal applications over the internet.
+  </p>
+
+  <ul>
+    <li>Encrypted site-to-site VPN</li>
+    <li>Secure branch access to HQ resources</li>
+    <li>Cost-effective MPLS alternative</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project11')">Read More</button>
+</div>
+
+
+
+
+<div class="project-card">
+  <i class="fas fa-user-shield"></i>
+
+  <h3> Department-Based Internet Control (Web & App Filtering)</h3>
+
+  <p>
+    Role-based internet access using
+    <strong>FortiGate Application Control & Web Filtering</strong>
+    to balance productivity, performance, and compliance.
+  </p>
+
+  <ul>
+    <li>Department-wise internet policies</li>
+    <li>Controlled app & web access</li>
+    <li>Improved productivity & compliance</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project12')">Read More</button>
+</div>
+
+
+
+ <div class="project-card">
+  <i class="fas fa-laptop-house"></i>
+
+  <h3> Secure Remote Access (SSL VPN)</h3>
+
+  <p>
+    Secure work-from-home connectivity using
+    <strong>FortiGate SSL VPN & FortiClient</strong>
+    with role-based access and strong encryption.
+  </p>
+
+  <ul>
+    <li>Secure WFH & hybrid access</li>
+    <li>Role-based VPN permissions</li>
+    <li>No exposure of internal systems</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project13')">Read More</button>
+</div>
+
+
+
+<div class="project-card">
+  <i class="fas fa-network-wired"></i>
+
+  <h3> Centralized Switch Management (FortiGate)</h3>
+
+  <p>
+    Simplified and consistent access-layer control using
+    <strong>FortiGate + FortiSwitch (FortiLink)</strong>
+    for centralized switch management.
+  </p>
+
+  <ul>
+    <li>Centralized switch control</li>
+    <li>Consistent VLAN & port policies</li>
+    <li>Reduced manual configuration errors</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project14')">Read More</button>
+</div>
+
+
+<div class="project-card">
+  <i class="fas fa-wifi"></i>
+
+  <h3> Office-Wide Wireless Coverage</h3>
+
+  <p>
+    Seamless WiFi roaming and user-based bandwidth control using
+    <strong>FortiAPs integrated with FortiGate</strong> for stable office connectivity.
+  </p>
+
+  <ul>
+    <li>Smooth roaming across floors</li>
+    <li>Priority bandwidth for key users</li>
+    <li>Centralized wireless management</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project15')">Read More</button>
+</div>
+
+
+
+<div class="project-card">
+  <i class="fas fa-shield-alt"></i>
+
+  <h3> Firewall Policy Optimization & Firmware Upgrade</h3>
+
+  <p>
+    Clean up legacy FortiGate firewall policies and upgrade firmware safely,
+    ensuring security and business continuity.
+  </p>
+
+  <ul>
+    <li>Optimized firewall rules</li>
+    <li>Staged firmware upgrade</li>
+    <li>Enhanced security and visibility</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project16')">Read More</button>
+</div>
+
+
+
+<div class="project-card">
+  <i class="fas fa-key"></i>
+
+  <h3> 2FA Using FortiToken for Secure Firewall Access</h3>
+
+  <p>
+    Protect critical firewall access with FortiToken OTP-based two-factor authentication,
+    reducing credential risks and strengthening security.
+  </p>
+
+  <ul>
+    <li>OTP-based 2FA for remote & privileged users</li>
+    <li>Integrated with FortiGate</li>
+    <li>Minimal user disruption</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project17')">Read More</button>
+</div>
+
+
+
+      </div>
+    </div>
+
+  </div>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+  
+  <div class="container">
+      <div class="content-card">
+
+        <h2> SOPHOS PROJECTS </h2>
+
+        <div class="project-grid">  
+
+<div class="project-card">
+  <i class="fas fa-network-wired"></i>
+
+  <h3> ISP Redundancy, SD-WAN & HA</h3>
+
+  <p>
+    Achieve zero downtime internet with Sophos firewall HA, SD-WAN, and intelligent ISP failover for continuous business operations.
+  </p>
+
+  <ul>
+    <li>Active–Passive firewall HA</li>
+    <li>SD-WAN for intelligent traffic steering</li>
+    <li>Seamless failover & prioritized routing</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project18')">Read More</button>
+</div>
+
+
+<div class="project-card">
+  <i class="fas fa-lock"></i>
+
+  <h3> Secure Branch Connectivity</h3>
+
+  <p>
+    Ensure reliable and secure access for multiple branches using Site-to-Site IPsec VPN with centralized policy control.
+  </p>
+
+  <ul>
+    <li>Encrypted Site-to-Site VPN</li>
+    <li>Centralized HQ policy management</li>
+    <li>Scalable and cost-effective branch connectivity</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project19')">Read More</button>
+</div>
+
+
+<div class="project-card">
+  <i class="fas fa-network-wired"></i>
+
+  <h3> Department-Wise Network Segmentation</h3>
+
+  <p>
+    Secure and isolate department networks while providing controlled guest WiFi access using Sophos Firewall, Switch, and APs.
+  </p>
+
+  <ul>
+    <li>VLAN-based department segmentation</li>
+    <li>Secure guest WiFi with captive portal</li>
+    <li>Centralized management across firewall, switches, and APs</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project20')">Read More</button>
+</div>
+
+
+
+<div class="project-card">
+  <i class="fas fa-key"></i>
+
+  <h3> Secure Remote Access with SSL VPN & 2FA</h3>
+
+  <p>
+    Provide secure, MFA-enabled remote access with role-based control for hybrid work users using Sophos SSL VPN.
+  </p>
+
+  <ul>
+    <li>SSL VPN with encrypted remote access</li>
+    <li>Two-factor authentication for compliance</li>
+    <li>Role-based access control for internal resources</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project21')">Read More</button>
+</div>
+
+
+<div class="project-card">
+  <i class="fas fa-shield-alt"></i>
+
+  <h3> Firewall Security Hardening & Upgrade</h3>
+
+  <p>
+    Clean, optimize, and harden your firewall policies with a safe firmware upgrade for zero downtime.
+  </p>
+
+  <ul>
+    <li>Firewall policy cleanup and optimization</li>
+    <li>Advanced security hardening (IPS, Web/App control, Malware)</li>
+    <li>Staged firmware upgrade with zero disruption</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project22')">Read More</button>
+</div>
+
+</div>
+</div>
+</div>
+
+
+
+
+  <div class="container">
+      <div class="content-card">
+
+        <h2> SOPHOS + ARUBA PROJECTS </h2>
+
+        <div class="project-grid">  
+
+<div class="project-card">
+  <i class="fas fa-network-wired"></i>
+
+  <h3>Zero-Trust Enterprise Network</h3>
+
+  <p>
+    Implement role-based access for wired & wireless users with centralized control and audit-ready compliance.
+  </p>
+
+  <ul>
+    <li>Zero-Trust segmentation across wired & wireless</li>
+    <li>Role-based access control for employees, contractors & guests</li>
+    <li>Centralized management with Sophos Firewall + Aruba switches/APs</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project23')">Read More</button>
+</div>
+
+
+
+
+
+<div class="project-card">
+  <i class="fas fa-network-wired"></i>
+
+  <h3>High-Availability Campus Network</h3>
+
+  <p>
+    Seamless WiFi roaming, application-aware traffic, and resilient HA firewall infrastructure for multi-floor campuses.
+  </p>
+
+  <ul>
+    <li>High-availability Sophos Firewall with dual ISP failover</li>
+    <li>Seamless Aruba wireless roaming with single SSID</li>
+    <li>Application-aware prioritization for Teams, Zoom, ERP</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project24')">Read More</button>
+</div>
+
+
+
+<div class="project-card">
+  <i class="fas fa-user-shield"></i>
+
+  <h3> Secure Guest & BYOD Network</h3>
+
+  <p>
+    Fully isolated Guest & BYOD access with port-level security,
+    bandwidth control, and zero exposure to corporate LAN.
+  </p>
+
+  <ul>
+    <li>Guest & BYOD isolation using VLANs and firewall policies</li>
+    <li>MAC-based port security on wired access</li>
+    <li>Bandwidth control and internet-only access for guests</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project25')">Read More</button>
+</div>
+
+
+      </div>
+    </div>
+
+  </div>
+  
+  
+
+
+<div class="container">
+      <div class="content-card">
+
+        <h2> NETGATE PROJECTS</h2>
+
+        <div class="project-grid">
+  
+  
+  
+
+<div class="project-card">
+  <i class="fas fa-shield-alt"></i>
+
+  <h3> Secure IoT, CCTV & Guest Network</h3>
+
+  <p>
+    Secure segmentation of IoT, CCTV, and guest users using switch-level isolation,
+    wireless VLANs, and centralized firewall enforcement.
+  </p>
+
+  <ul>
+    <li>Dedicated VLANs for IoT, CCTV, Guest & Corporate LAN</li>
+    <li>Switch-level port isolation & MAC binding</li>
+    <li>Wireless segmentation with UniFi SSIDs</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project26')">Read More</button>
+</div>
+
+
+
+
+<div class="project-card">
+  <i class="fas fa-video"></i>
+
+  <h3> Secure IoT, CCTV & Guest Network</h3>
+
+  <p>
+    Complete isolation of IoT devices, CCTV cameras, and guest users using
+    VLAN segmentation and centralized firewall control.
+  </p>
+
+  <ul>
+    <li>Dedicated VLANs for IoT, CCTV & Guest networks</li>
+    <li>Switch-level port security & isolation</li>
+    <li>Internet-only access for non-corporate users</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project27')">Read More</button>
+</div>
+
+
+
+<div class="project-card">
+  <i class="fas fa-wifi"></i>
+
+  <h3> High-Density Campus WiFi</h3>
+
+  <p>
+    Performance-optimized campus WiFi designed for high user density with
+    application-aware traffic control and seamless roaming.
+  </p>
+
+  <ul>
+    <li>High-density UniFi wireless design with seamless roaming</li>
+    <li>Switch-level QoS and VLAN-based traffic control</li>
+    <li>Firewall-based application prioritization</li>
+  </ul>
+
+  <button class="read-btn" onclick="openPopup('project28')">Read More</button>
+</div>
+
+
+
+      </div>
+    </div>
+
+  </div>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  <!-- ===== POPUP ===== -->
+  
+  
+  <div class="popup-bg" id="popup-bg">
+  
+  
+  
+    <div class="popup" id="project1" style="display:none;">
+      <button class="close-btn" onclick="closePopup()">Close</button>   
+     
+     <h3> 2FA-Based Firewall Admin Access (Multi-Admin)</h3>
+
+<p><em>Enterprise-grade firewall security with full accountability</em></p>
+
+<hr>
+
+<h3> Problem Statement</h3>
+
+<p>
+A growing organization needed secure firewall access for multiple administrators
+without using shared credentials or password-only logins.
+</p>
+
+<ul>
+  <li><strong>10 admins</strong> required secure access</li>
+  <li>Shared credentials posed security risks</li>
+  <li><strong>2FA enforcement</strong> was mandatory</li>
+  <li>Audit-ready, user-based access was required</li>
+</ul>
+
+<hr>
+
+<h3> Solution Architecture</h3>
+
+<p>
+I have deployed a <strong>centralized 2FA-enabled admin access model</strong>
+using <strong>FreeRADIUS (TOTP)</strong> integrated with <strong>pfSense</strong>.
+</p>
+
+<ul>
+  <li>Individual admin accounts with <strong>PIN + OTP</strong></li>
+  <li>Role-based admin access via RADIUS group mapping</li>
+  <li>Emergency local admin retained for fail-safe access</li>
+</ul>
+
+<hr>
+
+<h3> Business Impact</h3>
+
+<ul>
+  <li>Eliminated shared admin credentials</li>
+  <li>Strong 2FA without extra licensing cost</li>
+  <li>Centralized control and audit visibility</li>
+</ul>
+
+<hr>
+
+<h3> Final Outcome</h3>
+
+<ul>
+  <li> All admins secured with individual 2FA access</li>
+  <li> Fully traceable admin authentication logs</li>
+  <li> Firewall access aligned with security best practices</li>
+</ul>
+
+<hr>     
+     
+      
+    </div>
+    
+    
+    
+
+
+
+
+
+
+    <!-- Placeholder popups (empty) -->
+    <div class="popup" id="project2" style="display:none;">
+      <button class="close-btn" onclick="closePopup()">Close</button>
+      
+      
+      <h3> Guest Internet Access Control for Multi-Location Resorts</h3>
+
+<p><em>Centralized guest Wi-Fi control without NAC or controller costs</em></p>
+
+<hr>
+
+<h3> Problem Statement</h3>
+
+<p>
+A resort group with <strong>20+ locations</strong> needed centralized control over guest Wi-Fi,
+managed remotely by a small IT team.
+</p>
+
+<ul>
+  <li><strong>20+ locations</strong> managed by only <strong>2 IT admins</strong></li>
+  <li>No wireless controller or NAC due to cost</li>
+  <li>Flat network with no VLAN segmentation</li>
+  <li>Unauthorized and unpaid guest internet usage</li>
+</ul>
+
+<hr>
+
+<h3> Solution Architecture</h3>
+
+<p>
+I have implemented a <strong>pfSense Captive Portal–based guest access solution</strong>
+designed for multi-location resort environments.
+</p>
+
+<ul>
+  <li>Centralized guest access control across all sites</li>
+  <li>Remote approval by IT administrators</li>
+  <li>No additional hardware or licensing</li>
+  <li>Works with the existing flat network design</li>
+</ul>
+
+<hr>
+
+<h3> Business Impact</h3>
+
+<ul>
+  <li> Blocked unauthorized guest internet access</li>
+  <li> Centralized control for all locations</li>
+  <li> Reduced IT effort and site visits</li>
+</ul>
+
+<hr>
+
+<h3> Final Outcome</h3>
+
+<ul>
+  <li> Unified guest Wi-Fi policy across all resorts</li>
+  <li> Internet access enabled only after approval</li>
+  <li> Time-limited, auto-expiring guest access</li>
+</ul>
+
+<hr>
+
+
+       
+      
+    </div>
+    
+    
+    
+    
+    
+
+    <div class="popup" id="project3" style="display:none;">
+      <button class="close-btn" onclick="closePopup()">Close</button>
+  
+    <h3>MFA-Based Secure Remote Access (OpenVPN + FreeRADIUS)</h3>
+
+    <p><em>Secure remote connectivity with strong multi-factor protection</em></p>
+
+    <hr>
+
+    <h3>Problem Statement</h3>
+
+    <p>
+    With employees working remotely, the customer needed
+    secure VPN access to internal servers and applications
+    without relying on password-only authentication.
+    </p>
+
+    <ul>
+      <li>Remote and hybrid workforce</li>
+      <li>Secure access to internal resources</li>
+      <li>High risk of credential theft</li>
+      <li>Mandatory MFA requirement</li>
+    </ul>
+
+    <hr>
+
+    <h3>Solution Architecture</h3>
+
+    <p>
+    I have implemented a <strong>secure OpenVPN remote access solution</strong>
+    on <strong>pfSense</strong>, integrated with
+    <strong>FreeRADIUS</strong> to enforce MFA.
+    </p>
+
+    <ul>
+      <li>Encrypted OpenVPN remote access</li>
+      <li>Centralized authentication via FreeRADIUS</li>
+      <li>Password + OTP (MFA) for all VPN users</li>
+      <li>User-specific certificates for added security</li>
+    </ul>
+
+    <hr>
+
+    <h3>Business Impact</h3>
+
+    <ul>
+      <li> Strong MFA protection for remote users</li>
+      <li> Centralized access control and user management</li>
+      <li> Reduced risk of VPN compromise</li>
+    </ul>
+
+    <hr>
+
+    <h3>Final Outcome</h3>
+
+    <ul>
+      <li>All VPN users authenticated using MFA</li>
+      <li>Secure, encrypted remote access to internal systems</li>
+      <li>Significantly reduced unauthorized access risk</li>
+    </ul>
+
+    <hr>
+
+   
+
+  </div>
+    
+    
+    
+    
+    
+    
+    
+    
+
+    <div class="popup" id="project4" style="display:none;">
+      <button class="close-btn" onclick="closePopup()">Close</button>
+
+    <h3>24×7 Enterprise Bandwidth Optimization Using Multi-WAN</h3>
+
+    <p><em>Cost-optimized internet performance without additional ISP expenses</em></p>
+
+    <hr>
+
+    <h3>Problem Statement</h3>
+
+    <p>
+    A large enterprise with <strong>2000+ end devices</strong> operated around the clock
+    using multiple ISP links but faced bandwidth shortages and rising costs.
+    Adding new ISP links was not an option.
+    </p>
+
+    <ul>
+      <li>High user density during business hours</li>
+      <li>Multiple ISP links with different stability levels</li>
+      <li>No VLANs or managed switches available</li>
+      <li>Peak-hour congestion and user complaints</li>
+    </ul>
+
+    <hr>
+
+    <h3>Solution Architecture</h3>
+
+    <p>
+    I have implemented a <strong>scheduler-based multi-WAN routing design</strong>
+    to balance performance and cost across peak and non-peak hours.
+    </p>
+
+    <ul>
+      <li>Peak hours: Leased lines prioritized for stable performance</li>
+      <li>Off-peak hours: Broadband enabled for high-throughput tasks</li>
+      <li>Traffic shaping to prevent congestion</li>
+      <li>No dependency on VLANs or managed switches</li>
+    </ul>
+
+    <hr>
+
+    <h3>Business Impact</h3>
+
+    <ul>
+      <li> Stable internet for business-critical operations</li>
+      <li> Cost savings without adding new ISP links</li>
+      <li> Improved user experience and productivity</li>
+    </ul>
+
+    <hr>
+
+    <h3>Final Outcome</h3>
+
+    <ul>
+      <li>Predictable performance during business hours</li>
+      <li>Maximum bandwidth utilization during night hours</li>
+      <li>Significant reduction in user complaints</li>
+    </ul>
+
+    <hr>
+
+   
+      
+    </div>
+    
+    
+    
+    
+    
+    
+     <div class="popup" id="project5" style="display:none;">
+    <button class="close-btn" onclick="closePopup()">Close</button>
+
+    <h3>WireGuard Site-to-Site VPN Deployment</h3>
+
+    <p><em>Secure, resilient branch connectivity with centralized internet egress</em></p>
+
+    <hr>
+
+    <h3>Problem Statement</h3>
+
+    <p>
+    A business with a main office and branch office required
+    secure connectivity and centralized internet routing,
+    despite dynamic IPs and unstable ISP links at the branch.
+    </p>
+
+    <ul>
+      <li>Main office hosted a critical server with static IP</li>
+      <li>Branch used dual ISPs with dynamic addresses</li>
+      <li>Secure access needed for branch users</li>
+      <li>Internet traffic had to exit via the main office</li>
+    </ul>
+
+    <hr>
+
+    <h3>Solution Architecture</h3>
+
+    <p>
+    I have deployed a <strong>WireGuard-based site-to-site VPN</strong>
+    to securely connect both locations and centralize internet egress.
+    </p>
+
+    <ul>
+      <li>Encrypted WireGuard tunnel between sites</li>
+      <li>Dynamic endpoint handling for branch ISPs</li>
+      <li>Centralized internet routing via main office firewall</li>
+      <li>Resilient design to handle link instability</li>
+    </ul>
+
+    <hr>
+
+    <h3>Business Impact</h3>
+
+    <ul>
+      <li> Secure server access for branch users</li>
+      <li> Reliable connectivity despite dynamic IPs</li>
+      <li> Centralized control and compliance</li>
+    </ul>
+
+    <hr>
+
+    <h3>Final Outcome</h3>
+
+    <ul>
+      <li>Stable site-to-site VPN with zero downtime</li>
+      <li>Secure LAN-to-LAN connectivity</li>
+      <li>Branch internet traffic routed via HQ</li>
+    </ul>
+
+    <hr>
+
+   
+      
+      
+      
+      
+    </div>
+    
+    
+    
+    
+    
+    
+     <div class="popup" id="project6" style="display:none;">
+    <button class="close-btn" onclick="closePopup()">Close</button>
+
+    <h3>High Availability Firewall Cluster with CARP</h3>
+
+    <p><em>Enterprise-grade firewall HA with seamless failover and zero downtime</em></p>
+
+    <hr>
+
+    <h3>Problem Statement</h3>
+
+    <p>
+    The customer required uninterrupted internet and internal network access.
+    Firewall failure could not impact business operations, and all users
+    needed to continue using the same gateway IP during failover.
+    </p>
+
+    <ul>
+      <li>Zero tolerance for network downtime</li>
+      <li>Single gateway IP requirement</li>
+      <li>Automatic failover without manual action</li>
+      <li>Fully synchronized firewall configuration and states</li>
+    </ul>
+
+    <hr>
+
+    <h3>Solution Architecture</h3>
+
+    <p>
+    I have deployed an <strong>active-passive pfSense HA cluster</strong>
+    using <strong>CARP</strong> to provide seamless gateway failover.
+    </p>
+
+    <ul>
+      <li>CARP virtual IPs on WAN and LAN</li>
+      <li>pfsync for firewall state synchronization</li>
+      <li>XMLRPC for real-time configuration sync</li>
+      <li>Dedicated HA sync interface</li>
+    </ul>
+
+    <hr>
+
+    <h3>Business Impact</h3>
+
+    <ul>
+      <li> Zero single point of firewall failure</li>
+      <li> Continuous network availability</li>
+      <li> No manual intervention during failover</li>
+    </ul>
+
+    <hr>
+
+    <h3>Final Outcome</h3>
+
+    <ul>
+      <li>Uninterrupted internet and LAN connectivity</li>
+      <li>Seamless firewall failover</li>
+      <li>Highly resilient and reliable network operations</li>
+    </ul>
+
+    <hr>
+
+   
+      
+    </div>
+    
+    
+    
+    
+    
+    
+     <div class="popup" id="project7" style="display:none;">
+    <button class="close-btn" onclick="closePopup()">Close</button>
+
+    <h3>QoS – HFSC Based Bandwidth Control (pfSense)</h3>
+
+    <p><em>Enterprise-grade bandwidth optimization and fair traffic prioritization</em></p>
+
+    <hr>
+
+    <h3>Problem Statement</h3>
+
+    <p>
+    The organization had a <strong>300 Mbps internet connection</strong>
+    shared by <strong>100 users</strong> across multiple teams including
+    Development, Testing, IT, HR, and Sales.
+    </p>
+
+    <ul>
+      <li>Bandwidth hogging by a few users</li>
+      <li>No budget for additional ISP or bandwidth</li>
+      <li>No traffic prioritization between teams</li>
+      <li>Performance issues during peak hours</li>
+    </ul>
+
+    <hr>
+
+    <h3>Solution Architecture</h3>
+
+    <p>
+    I have implemented <strong>HFSC-based QoS traffic shaping</strong> on pfSense
+    to ensure predictable and fair bandwidth usage without increasing costs.
+    </p>
+
+    <ul>
+      <li>Guaranteed minimum bandwidth for critical teams</li>
+      <li>Priority-based traffic control</li>
+      <li>Dynamic borrowing of unused bandwidth</li>
+      <li>Fair sharing across all departments</li>
+      <li>Stable performance during peak usage</li>
+    </ul>
+
+    <hr>
+
+    <h3>Business Impact</h3>
+
+    <ul>
+      <li> No additional ISP or bandwidth cost</li>
+      <li> Guaranteed performance for IT and Development teams</li>
+      <li> Prevents bandwidth abuse</li>
+      <li> Improved productivity across all teams</li>
+      <li> Enterprise-grade QoS using existing infrastructure</li>
+    </ul>
+
+    <hr>
+
+    <h3>Final Outcome</h3>
+
+    <ul>
+      <li>Consistent internet performance for critical teams</li>
+      <li>Fair bandwidth distribution for all users</li>
+      <li>Stable and responsive network during peak hours</li>
+      <li>Zero business disruption without extra cost</li>
+    </ul>
+
+    <hr>
+
+ 
+    </div>
+    
+    
+  </div>
+  
+  
+  </div>
+  
+  
+  
+  <div class="popup-bg" id="popup-bg2">
+  
+    <div class="popup" id="project8">
+      <button class="close-btn" onclick="closePopup()">Close</button>
+    <h3>SD-WAN Bandwidth Control & ISP Instability Handling</h3>
+
+    <p><em>Stable, cost-effective internet using smart SD-WAN design</em></p>
+
+    <hr>
+
+    <h3>Problem Statement</h3>
+
+    <p>
+    A <strong>200-user organization</strong> depended on two
+    <strong>500 Mbps broadband ISPs</strong> that suffered frequent outages.
+    The customer had no budget for leased lines and faced productivity loss
+    due to manual gateway switching.
+    </p>
+
+    <ul>
+      <li>1–2 ISP outages per day</li>
+      <li>No budget for leased line</li>
+      <li>Different internet needs across departments</li>
+    </ul>
+
+    <hr>
+
+    <h3>Solution Architecture</h3>
+
+    <p>
+    I have deployed a <strong>FortiGate SD-WAN solution</strong> with automatic
+    failover and intelligent bandwidth prioritization.
+    </p>
+
+    <ul>
+      <li>
+        <strong>SD-WAN with link health monitoring</strong>
+        <ul>
+          <li>Real-time ISP checks</li>
+          <li>Automatic failover</li>
+        </ul>
+      </li>
+
+      <li>
+        <strong>Department-wise traffic priority</strong>
+        <ul>
+          <li> High – Developers & Testers</li>
+          <li> Medium – Management</li>
+          <li> Low – HR</li>
+        </ul>
+      </li>
+    </ul>
+
+    <p>
+    The design delivered <strong>enterprise-grade stability</strong>
+    using existing broadband links without additional cost.
+    </p>
+
+    <hr>
+
+    <h3>Business Impact</h3>
+
+    <ul>
+      <li> Avoided leased line costs</li>
+      <li> Zero manual intervention</li>
+      <li> Improved productivity</li>
+      <li> Stable internet for all teams</li>
+    </ul>
+
+    <hr>
+
+    <h3>Final Outcome</h3>
+
+    <ul>
+      <li>Users no longer noticed ISP outages</li>
+      <li>Critical teams received consistent performance</li>
+      <li>Failover became fully automatic</li>
+      <li>User satisfaction improved significantly</li>
+    </ul>
+
+    <hr>
+
+  
+
+
+  </div>
+  
+  
+   <div class="popup" id="project9">
+      <button class="close-btn" onclick="closePopup()">Close</button>
+  
+
+    <h3> High Availability Firewall for Business-Critical Internet (FortiGate)</h3>
+
+    <p><em>Enterprise-grade firewall resilience with zero business disruption</em></p>
+
+    <hr>
+
+    <h3>Problem Statement</h3>
+
+    <p>
+    The organization relied completely on internet-based applications such as
+    <strong>ERP, email, and cloud platforms</strong>.
+    Any firewall failure resulted in <strong>complete business downtime</strong>.
+    </p>
+
+    <hr>
+
+    <h3>Solution Architecture</h3>
+
+    <p>
+    I have implemented a <strong>FortiGate Active–Passive High Availability firewall cluster</strong>
+    with session synchronization to ensure seamless failover.
+    </p>
+
+    <ul>
+      <li>Active–Passive firewall clustering</li>
+      <li>Session & state synchronization</li>
+      <li>Dedicated HA heartbeat links</li>
+      <li>Failover tested under live traffic</li>
+    </ul>
+
+    <hr>
+
+    <h3>Business Impact</h3>
+
+    <ul>
+      <li>Zero internet downtime</li>
+      <li>No manual intervention during failures</li>
+      <li>Continuous access to business applications</li>
+    </ul>
+
+    <hr>
+
+    <h3>Final Outcome</h3>
+
+    <ul>
+      <li>Seamless firewall failover</li>
+      <li>No user session drops</li>
+      <li>Maintenance without business impact</li>
+    </ul>
+
+    <hr>
+
+   
+
+</div>
+
+
+
+
+
+<div class="popup" id="project10">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> Secure Department-Wise Network Segmentation with Isolated Guest WiFi (Fortinet)</h3>
+
+  <p><em>Eliminating flat-network risks with smart VLAN-based segmentation</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    The organization was operating on a <strong>flat Layer-2 network</strong>,
+    exposing all departments to <strong>security, performance, and compliance risks</strong>.
+  </p>
+
+  <ul>
+    <li>No isolation between HR, Finance, IT, and Sales</li>
+    <li>Employees could access other departments’ systems</li>
+    <li>High broadcast traffic reduced network performance</li>
+    <li>Guests and vendors shared the same WiFi as employees</li>
+    <li>High risk of internal data leakage</li>
+  </ul>
+
+  <p>
+    The customer needed a <strong>secure and scalable solution</strong>
+    without increasing hardware cost or operational complexity.
+  </p>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <p>
+    I have implemented a <strong>VLAN-based network segmentation architecture</strong>
+    using the <strong>Fortinet ecosystem</strong>, ensuring strict isolation
+    and centralized policy control.
+  </p>
+
+  <ul>
+    <li>Department-wise VLAN segmentation (HR, Finance, IT, Sales)</li>
+    <li>Zero-trust enforced between departments</li>
+    <li>Controlled inter-department access using firewall policies</li>
+    <li>Fully isolated Guest WiFi with internet-only access</li>
+    <li>Centralized enforcement and visibility via FortiGate</li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li>Eliminated internal data exposure</li>
+    <li>Protected sensitive HR and Finance systems</li>
+    <li>Prevented guest access to internal resources</li>
+    <li>Improved network performance</li>
+    <li>No additional hardware investment required</li>
+  </ul>
+
+  <hr>
+
+  <h3> Final Outcome</h3>
+
+  <ul>
+    <li>Secure department-wise isolation achieved</li>
+    <li>Guest WiFi fully separated from LAN</li>
+    <li>Improved performance and reduced broadcast traffic</li>
+    <li>Full visibility and control for IT team</li>
+    <li>Compliance-ready logging enabled</li>
+  </ul>
+
+  <hr>
+
+ 
+</div>
+
+
+  
+  
+  
+<div class="popup" id="project11">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> Secure Branch Connectivity Using IPsec VPN (Fortinet)</h3>
+
+  <p><em>Enterprise-grade encrypted connectivity without MPLS or leased lines</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    The organization operated a <strong>small branch office</strong>
+    that required secure and continuous access to
+    <strong>file servers and internal business applications</strong>
+    hosted at the Head Office.
+  </p>
+
+  <ul>
+    <li>Secure data transmission over the public internet</li>
+    <li>Protection of internal systems from external exposure</li>
+    <li>Reliable access for branch users</li>
+    <li>Avoiding high-cost leased lines or MPLS</li>
+  </ul>
+
+  <p>
+    The customer needed a <strong>secure, reliable, and cost-effective connectivity solution</strong>
+    without increasing recurring operational expenses.
+  </p>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <p>
+    I have designed and implemented a
+    <strong>Site-to-Site IPsec VPN architecture using FortiGate firewalls</strong>,
+    enabling encrypted communication between the Head Office and Branch Office.
+  </p>
+
+  <ul>
+    <li>Industry-standard IPsec encryption for all inter-office traffic</li>
+    <li>Secure tunnel between HQ and Branch</li>
+    <li>Only required business applications allowed across the VPN</li>
+    <li>Transparent access for branch users with no device changes</li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li>Eliminated dependency on leased lines and MPLS</li>
+    <li>Secured business data over the public internet</li>
+    <li>Reduced infrastructure and connectivity costs</li>
+    <li>Scalable model for future branch expansion</li>
+  </ul>
+
+  <hr>
+
+  <h3> Final Outcome</h3>
+
+  <ul>
+    <li>Branch users securely accessed Head Office systems</li>
+    <li>Stable and reliable performance across locations</li>
+    <li>End-to-end encrypted communication achieved</li>
+    <li>Smooth business operations without added costs</li>
+  </ul>
+
+  <hr>
+
+  
+</div>
+
+
+
+
+<div class="popup" id="project12">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> Department-Based Internet Control Using Application Control & Web Filtering</h3>
+
+  <p><em>Smart internet governance aligned with real business roles</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    The organization had multiple departments with
+    <strong>very different internet usage requirements</strong>,
+    but all users were governed by a <strong>single unrestricted internet policy</strong>.
+  </p>
+
+  <p>This resulted in:</p>
+
+  <ul>
+    <li>Excessive bandwidth consumption</li>
+    <li>Performance issues for business-critical applications</li>
+    <li>Productivity loss and compliance concerns</li>
+  </ul>
+
+  <p>
+    Technical teams required broad access, while
+    <strong>HR, Finance, and Management</strong> needed restricted and controlled browsing.
+  </p>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <p>
+    I have implemented a
+    <strong>department-aware internet control framework</strong>
+    using <strong>FortiGate Application Control and Web Filtering</strong>,
+    aligned directly with job roles.
+  </p>
+
+  <ul>
+    <li>Different internet policies mapped to departments</li>
+    <li>Application control to restrict non-business apps</li>
+    <li>Category-based web filtering per department</li>
+    <li>Centralized visibility and logging via FortiGate</li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li>Improved application performance without extra bandwidth</li>
+    <li>Increased productivity during working hours</li>
+    <li>Met compliance and acceptable usage requirements</li>
+    <li>User-friendly internet control without full blocking</li>
+  </ul>
+
+  <hr>
+
+  <h3> Final Outcome</h3>
+
+  <ul>
+    <li>Stable and responsive business applications</li>
+    <li>Internet access aligned with department roles</li>
+    <li>Clear visibility for audits and management</li>
+    <li>Balanced security without disrupting users</li>
+  </ul>
+
+  <hr>
+
+ 
+</div>
+
+
+
+
+<div class="popup" id="project13">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> Secure Remote Access for Work-From-Home Users Using SSL VPN (FortiClient)</h3>
+
+  <p><em>Enterprise-grade remote access without exposing internal networks</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    The organization had around <strong>200 employees</strong> working in
+    <strong>work-from-home and hybrid models</strong>.
+    Their earlier remote access method relied on insecure techniques.
+  </p>
+
+  <ul>
+    <li>Use of port forwarding and shared credentials</li>
+    <li>Internal systems exposed to the public internet</li>
+    <li>No role-based access control</li>
+    <li>Frequent connectivity and performance issues</li>
+  </ul>
+
+  <p>
+    They required a <strong>secure, scalable, and controlled remote access solution</strong>
+    without impacting user productivity.
+  </p>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <p>
+    I have deployed a <strong>FortiGate SSL VPN solution using FortiClient</strong>
+    with role-based access and optimized routing.
+  </p>
+
+  <ul>
+    <li>Encrypted SSL VPN access for remote users</li>
+    <li>Role-based access for developers, management, and support teams</li>
+    <li>Split tunneling for better performance</li>
+    <li>Centralized monitoring of VPN users and sessions</li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li>Eliminated insecure remote access methods</li>
+    <li>Protected internal systems from public exposure</li>
+    <li>Reduced operational and licensing costs</li>
+    <li>Improved user experience for remote teams</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li>Secure and stable access for work-from-home users</li>
+    <li>Access strictly aligned with user roles</li>
+    <li>No performance impact on internal applications</li>
+    <li>Improved confidence in remote access security</li>
+  </ul>
+
+  <hr>
+
+
+</div>
+
+
+
+<div class="popup" id="project14">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> Centralized Switch Management with FortiGate</h3>
+
+  <p><em>Unified, reliable, and error-free access switch management</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    The customer was operating multiple access switches managed individually,
+    leading to frequent operational and reliability issues.
+  </p>
+
+  <ul>
+    <li>Configuration inconsistencies across switches</li>
+    <li>Manual changes causing outages and errors</li>
+    <li>Slow VLAN and port configuration deployments</li>
+    <li>High troubleshooting and operational overhead</li>
+    <li>Limited visibility into switch configurations</li>
+  </ul>
+
+  <p>
+    They required a <strong>centralized and standardized switch management solution</strong>
+    to improve reliability and reduce manual effort.
+  </p>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <p>
+    I have implemented <strong>FortiLink-based centralized switch management</strong>
+    using <strong>FortiGate and FortiSwitch</strong>.
+  </p>
+
+  <ul>
+    <li>Centralized management of all access switches via FortiGate</li>
+    <li>Uniform VLAN and port policy enforcement</li>
+    <li>Consistent configuration pushed to all switches</li>
+    <li>Reduced manual configuration and errors</li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li>Reduced administration and operational effort</li>
+    <li>Eliminated configuration drift across switches</li>
+    <li>Faster and safer network changes</li>
+    <li>Improved overall network stability</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li>Centralized visibility and control for the IT team</li>
+    <li>Reliable and consistent switch configurations</li>
+    <li>Faster VLAN and access policy deployment</li>
+    <li>Improved network uptime and performance</li>
+  </ul>
+
+  <hr>
+
+
+</div>
+
+
+<div class="popup" id="project15">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> Office-Wide Wireless Coverage with FortiAP + FortiGate</h3>
+
+  <p><em>Seamless roaming, stable connectivity, and intelligent traffic management for office users</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    Multi-floor office with users moving frequently between workstations, meeting rooms, and conference halls,
+    causing WiFi issues:
+  </p>
+
+  <ul>
+    <li>Frequent disconnections and slow performance during meetings</li>
+    <li>Poor coverage and roaming interruptions</li>
+    <li>No central wireless management</li>
+    <li>Uncontrolled bandwidth usage by general users</li>
+    <li>Critical users not prioritized for business applications</li>
+  </ul>
+
+  <p>
+    The customer needed <strong>stable WiFi, seamless roaming, and bandwidth control</strong>
+    without deploying a dedicated wireless controller.
+  </p>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <p>
+    Deployed a centralized wireless network using <strong>FortiAPs managed via FortiGate</strong>,
+    providing seamless roaming and role-based traffic shaping.
+  </p>
+
+  <ul>
+    <li>Seamless WiFi roaming across multiple floors with a common SSID</li>
+    <li>Centralized management and monitoring of all access points</li>
+    <li>User-based bandwidth control: priority for management/technical teams</li>
+    <li>Fair bandwidth allocation to prevent network congestion</li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li>Cost avoided by not deploying a separate wireless controller</li>
+    <li>Improved WiFi performance using existing infrastructure</li>
+    <li>Reduced bandwidth pressure during peak hours</li>
+    <li>Centralized monitoring for IT teams</li>
+    <li>Enhanced user experience across the office</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li>Seamless WiFi roaming across all floors</li>
+    <li>Consistent performance for high-priority users during critical tasks</li>
+    <li>Stable connectivity for business-critical applications</li>
+    <li>Overall wireless network reliability and user satisfaction improved</li>
+  </ul>
+
+  <hr>
+
+  
+</div>
+
+
+
+<div class="popup" id="project16">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> Firewall Policy Optimization and FortiGate Firmware Upgrade</h3>
+
+  <p><em>Secure cleanup and upgrade for FortiGate firewalls with zero business disruption</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    Long-running FortiGate firewall without regular policy reviews or firmware updates led to:
+  </p>
+
+  <ul>
+    <li>Many unused, duplicate, and overly permissive rules</li>
+    <li>Difficulty in managing firewall configuration</li>
+    <li>Outdated firmware missing security features</li>
+    <li>Compatibility issues with FortiSwitch and FortiAP</li>
+    <li>Risk of operational impact during upgrade</li>
+  </ul>
+
+  <p>
+    The customer needed a <strong>structured, risk-free optimization and upgrade plan</strong>.
+  </p>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <ul>
+    <li>
+      <strong>Firewall Policy Audit & Cleanup</strong>
+      <ul>
+        <li>Reviewed all rules with hit counts and logs</li>
+        <li>Removed obsolete and redundant policies</li>
+        <li>Optimized rule order and security profiles</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Safe and Staged Firmware Upgrade</strong>
+      <ul>
+        <li>Planned upgrade path with backups and compatibility checks</li>
+        <li>Staged deployment to reach stable target version</li>
+        <li>Verified VPN, internet access, and FortiSwitch/FortiAP integration post-upgrade</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Enhanced Security and Logging</strong>
+      <ul>
+        <li>Enabled advanced FortiOS security features</li>
+        <li>Improved visibility and reporting through enhanced logs</li>
+      </ul>
+    </li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li>Extended firewall lifecycle and avoided replacement costs</li>
+    <li>Improved performance and operational efficiency</li>
+    <li>Enhanced security posture with modern FortiOS features</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li>Firewall policies became cleaner, secure, and easier to manage</li>
+    <li>Firmware upgraded successfully without business impact</li>
+    <li>Restored stability and Fortinet ecosystem compatibility</li>
+    <li>Access to new security features and management tools</li>
+  </ul>
+
+  <hr>
+
+ 
+</div>
+
+
+
+<div class="popup" id="project17">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> Two-Factor Authentication (2FA) Using FortiToken for Secure Firewall Access</h3>
+
+  <p><em>Secure OTP-based access to FortiGate firewalls for remote and privileged users</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    Multiple users accessed critical applications through FortiGate using only username/password.
+    Security audit revealed:
+  </p>
+
+  <ul>
+    <li>Credential sharing and weak passwords</li>
+    <li>Risk of unauthorized access for remote and privileged users</li>
+    <li>No additional authentication layer for sensitive resources</li>
+    <li>Need for simple MFA without extra infrastructure</li>
+  </ul>
+
+  <p>
+    The customer required a <strong>secure 2FA solution</strong> that protected resources even if credentials were compromised.
+  </p>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <ul>
+    <li>
+      <strong>FortiToken Deployment</strong>
+      <ul>
+        <li>Deployed 2FA for selected remote users, admins, and management</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Secure Authentication Policy</strong>
+      <ul>
+        <li>Username + Password + OTP enforced via FortiToken</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Controlled Access Integration</strong>
+      <ul>
+        <li>Applied 2FA to SSL VPN via FortiClient</li>
+        <li>Applied 2FA to firewall policies protecting critical applications</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Monitoring & Compliance</strong>
+      <ul>
+        <li>Enabled logging for successful and failed authentication attempts</li>
+      </ul>
+    </li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li>Strengthened access security without additional MFA servers</li>
+    <li>Reduced risk of unauthorized access from stolen credentials</li>
+    <li>Compliance and audit requirements met</li>
+    <li>Scalable, simple solution using existing FortiGate infrastructure</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li>Successful 2FA deployment with minimal disruption</li>
+    <li>Remote and privileged users now protected with OTP</li>
+    <li>Security audit issues resolved</li>
+    <li>Management confident in secure access controls</li>
+  </ul>
+
+  <hr>
+
+ 
+</div>
+
+
+  
+</div>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+<div class="popup-bg" id="popup-bg3">
+
+
+
+<div class="popup" id="project18">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> ISP Redundancy, SD-WAN & High Availability for Zero Downtime Internet</h3>
+
+  <p><em>Continuous internet access and resilient cloud connectivity for mid-sized IT organizations</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    ~250 users relied entirely on cloud-based applications (Office 365, ERP, Git, Zoom). The customer faced frequent ISP flaps and had:
+  </p>
+
+  <ul>
+    <li>No budget for leased line</li>
+    <li>Zero tolerance for downtime</li>
+    <li>Need for seamless business continuity and uninterrupted cloud access</li>
+  </ul>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <ul>
+    <li>
+      <strong>Sophos Firewall HA (Active–Passive)</strong>
+      <ul>
+        <li>Dedicated heartbeat & sync links</li>
+        <li>Session persistence with seamless failover</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>SD-WAN Implementation</strong>
+      <ul>
+        <li>Intelligent traffic steering based on latency, packet loss, and jitter</li>
+        <li>Application-aware routing for critical services</li>
+        <li>Load balancing across both ISPs</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Traffic Prioritization</strong>
+      <ul>
+        <li>Critical apps routed via preferred ISP</li>
+        <li>General traffic load-balanced</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Live Failover Validation</strong>
+      <ul>
+        <li>Tested under production traffic to ensure zero disruption</li>
+      </ul>
+    </li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li> Continuous internet availability without leased line costs</li>
+    <li> Business continuity during ISP outages</li>
+    <li> No manual intervention for failover</li>
+    <li> Improved performance for critical cloud apps</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li>Seamless internet access even during ISP failures</li>
+    <li>No user complaints during failovers or reboots</li>
+    <li>24/7 business operations maintained</li>
+  </ul>
+
+  <hr>
+
+  <h3>Why Customers Choose Us</h3>
+
+  <ul>
+    <li>Expertise in SD-WAN & HA deployments</li>
+    <li>Proven zero-downtime network architectures</li>
+    <li>Enterprise-grade resilience without extra hardware</li>
+    <li>Focus on real-world validation & reliability</li>
+  </ul>
+
+  <hr>
+
+  
+</div>
+
+
+
+
+<div class="popup" id="project19">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> Secure Branch Connectivity with Site-to-Site IPsec VPN & Central Policy Control</h3>
+
+  <p><em>Reliable and secure connectivity for multiple branches with centralized management and cost savings</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    A corporate HQ had three remote branches requiring access to critical business applications (ERP, file servers, internal portals). Challenges included:
+  </p>
+
+  <ul>
+    <li>Branch traffic exposed over the public internet</li>
+    <li>Lack of network segmentation and centralized control</li>
+    <li>No visibility or auditing of branch traffic</li>
+    <li>MPLS or leased lines too costly</li>
+  </ul>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <ul>
+    <li>
+      <strong>Secure Site-to-Site IPsec VPN</strong>
+      <ul>
+        <li>Encrypted tunnels between HQ and each branch</li>
+        <li>Business traffic protected from internet exposure</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Route-Based VPN for Scalability</strong>
+      <ul>
+        <li>Simplified routing for branch expansion</li>
+        <li>Flexible control for future growth</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Centralized Policy Control</strong>
+      <ul>
+        <li>HQ firewall manages VPN policies and access rules</li>
+        <li>Branch traffic controlled per application and service</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Strong Security & Monitoring</strong>
+      <ul>
+        <li>Industry-standard encryption and authentication</li>
+        <li>Detailed traffic logging for compliance</li>
+        <li>VPN health monitoring for stable connectivity</li>
+      </ul>
+    </li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li> Avoided expensive MPLS or leased line connectivity</li>
+    <li> Reduced ISP and operational costs</li>
+    <li> Centralized control over branch traffic policies</li>
+    <li> Improved security and compliance through monitoring</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li> Encrypted and secure connectivity between HQ and all branches</li>
+    <li> Stable and reliable access for branch users</li>
+    <li> Centralized monitoring and policy control simplified management</li>
+    <li> Faster troubleshooting and improved network visibility</li>
+  </ul>
+
+  <hr>
+
+  <h3>Why Customers Choose Us</h3>
+
+  <ul>
+    <li>Expertise in Sophos Firewall & Site-to-Site IPsec VPN</li>
+    <li>Focus on secure, scalable branch connectivity</li>
+    <li>Cost-effective alternative to MPLS</li>
+    <li>Enterprise-grade solution with minimal complexity</li>
+  </ul>
+
+  <hr>
+
+
+</div>
+
+
+<div class="popup" id="project20">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> Department-Wise Network Segmentation with Secure Guest WiFi</h3>
+
+  <p><em>Secure VLAN-based segmentation and guest access without additional hardware</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    The customer’s office network was flat (Layer-2), causing security and performance issues:
+  </p>
+
+  <ul>
+    <li>No isolation between departments (HR, Finance, IT, Sales)</li>
+    <li>Users could freely access other department resources</li>
+    <li>High risk of lateral movement and data leakage</li>
+    <li>Guest WiFi mixed with internal traffic</li>
+    <li>No centralized network visibility or control</li>
+  </ul>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <ul>
+    <li>
+      <strong>VLAN-Based Department Segmentation</strong>
+      <ul>
+        <li>Dedicated VLANs for HR, Finance, IT, Sales, and Servers</li>
+        <li>Inter-VLAN access restricted via firewall policies</li>
+        <li>Enhanced security profiles applied to active VLANs</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Secure Guest WiFi</strong>
+      <ul>
+        <li>Guest VLAN with captive portal authentication</li>
+        <li>Internet-only access for guests, no visibility to internal LAN</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Centralized Management & Visibility</strong>
+      <ul>
+        <li>Sophos Firewall as the security controller</li>
+        <li>Sophos Switches manage VLANs at access layer</li>
+        <li>Sophos APs provide secure wireless connectivity</li>
+        <li>Unified management across all devices</li>
+      </ul>
+    </li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li> Eliminated security risks from flat network topology</li>
+    <li> Prevented lateral movement and potential data leakage</li>
+    <li> Improved network performance with reduced broadcast traffic</li>
+    <li> Centralized visibility and management for IT team</li>
+    <li> No extra hardware or third-party controllers required</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li> Departments fully isolated for secure operations</li>
+    <li> Guest users restricted to internet-only access</li>
+    <li> Improved stability and performance across the network</li>
+    <li> Centralized monitoring and management enabled</li>
+  </ul>
+
+  <hr>
+
+  <h3>Why Customers Choose Us</h3>
+
+  <ul>
+    <li>Expertise in Sophos Firewall + Switch + AP integration</li>
+    <li>Strong focus on secure network segmentation and guest access</li>
+    <li>Proven enterprise-grade solutions with minimal cost</li>
+    <li>Practical approach with centralized management and compliance</li>
+  </ul>
+
+  <hr>
+
+ 
+</div>
+
+
+<div class="popup" id="project21">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3>Secure Remote Access with SSL VPN, Two-Factor Authentication & User-Based Access Control</h3>
+
+  <p><em>Hybrid work-ready secure remote access with MFA and role-based policies</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    The organization had ~200 users in a hybrid work environment. Existing remote access had security and compliance risks:
+  </p>
+
+  <ul>
+    <li>Remote users needed access to internal resources from home</li>
+    <li>No role-based access control</li>
+    <li>MFA required for security audits</li>
+    <li>Port forwarding and shared credentials were used</li>
+    <li>Remote access needed to be secure without hurting user experience</li>
+  </ul>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <ul>
+    <li>
+      <strong>Secure SSL VPN Access</strong>
+      <ul>
+        <li>Encrypted remote access for hybrid workforce</li>
+        <li>No exposed ports or direct exposure of internal services</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Two-Factor Authentication (MFA)</strong>
+      <ul>
+        <li>OTP-based MFA integrated with Sophos Firewall</li>
+        <li>Compliance-ready authentication for audits</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Role-Based Access Control</strong>
+      <ul>
+        <li>Separate VPN policies per user group</li>
+        <li>Developers access development servers only</li>
+        <li>Management access to ERP and dashboards</li>
+        <li>Support team access restricted to relevant apps</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Optimized Performance</strong>
+      <ul>
+        <li>Split tunneling enabled for efficient bandwidth usage</li>
+        <li>Improved remote user performance without full tunnel load</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Centralized Logging & Auditing</strong>
+      <ul>
+        <li>Detailed logs for monitoring user activity</li>
+        <li>Improved accountability and incident response</li>
+      </ul>
+    </li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li> MFA-based remote access compliance achieved</li>
+    <li> Role-based access for internal resources enforced</li>
+    <li> Eliminated need for third-party VPN/MFA solutions</li>
+    <li> Reduced operational and licensing costs</li>
+    <li> Improved security posture and audit readiness</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li> Secure and compliant remote access for hybrid workforce</li>
+    <li> Role-based access control ensures least-privilege</li>
+    <li> Stable performance with split tunneling</li>
+    <li> Security audits passed with improved governance</li>
+  </ul>
+
+  <hr>
+
+  <h3>Why Customers Choose Us</h3>
+
+  <ul>
+    <li>Expertise in Sophos SSL VPN & MFA integration</li>
+    <li>Secure hybrid work enablement with compliance-ready access</li>
+    <li>Enterprise-grade security with simplified management</li>
+    <li>Efficient remote access deployment for hybrid teams</li>
+  </ul>
+
+  <hr>
+
+
+</div>
+
+
+
+<div class="popup" id="project22">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> Firewall Security Hardening, Policy Optimization & Safe Firmware Upgrade</h3>
+
+  <p><em>Comprehensive firewall optimization with enhanced security and zero downtime</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    The customer’s firewall environment had become complex and risky:
+  </p>
+
+  <ul>
+    <li>Hundreds of unused and duplicate firewall rules</li>
+    <li>Over-permissive policies allowing excessive access</li>
+    <li>Outdated firmware missing critical security features</li>
+    <li>Audit findings highlighting security, performance, and compliance issues</li>
+    <li>Risk of downtime during firmware upgrade</li>
+  </ul>
+
+  <p>
+    They needed a secure, compliant firewall posture without impacting business operations.
+  </p>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <ul>
+    <li>
+      <strong>Firewall Policy Optimization</strong>
+      <ul>
+        <li>Reviewed rules using hit-counts and traffic analysis</li>
+        <li>Removed unused and redundant policies</li>
+        <li>Reordered rules for efficiency and security</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Security Hardening with Advanced Protection</strong>
+      <ul>
+        <li>Enabled enterprise-grade security profiles:</li>
+        <li>Intrusion Prevention System (IPS)</li>
+        <li>Web Control & Application Control</li>
+        <li>Malware Protection & SSL Inspection</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Safe Firmware Upgrade Strategy</strong>
+      <ul>
+        <li>Planned and staged firmware upgrade</li>
+        <li>Ensured compatibility and stability at each step</li>
+        <li>Validated critical services post-upgrade</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Post-Upgrade Validation & Assurance</strong>
+      <ul>
+        <li>Verified VPN, internet, WiFi, and firewall policies</li>
+        <li>Ensured uninterrupted business operations</li>
+      </ul>
+    </li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li> Reduced security risk from over-permissive rules</li>
+    <li> Improved firewall performance and stability</li>
+    <li> Enhanced visibility and reporting of network traffic</li>
+    <li> Extended lifecycle of firewall hardware</li>
+    <li> Avoided investment in new firewall replacement</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li> Firewall configuration became cleaner, stronger, and easier to manage</li>
+    <li> Performance and stability improved significantly</li>
+    <li> Security visibility and reporting enhanced</li>
+    <li> Zero downtime during upgrade; business operations uninterrupted</li>
+  </ul>
+
+  <hr>
+
+  <h3>Why Customers Choose Us</h3>
+
+  <ul>
+    <li>Expertise in firewall hardening and security posture improvement</li>
+    <li>Proven approach for policy optimization and compliance readiness</li>
+    <li>Safe, staged upgrade strategy with zero downtime</li>
+    <li>Enterprise-grade security delivered with minimal disruption</li>
+  </ul>
+
+  <hr>
+
+
+</div>
+
+
+
+
+<div class="popup-bg" id="popup-bg4">
+
+<div class="popup" id="project23">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> Zero-Trust Enterprise Network with Role-Based Wired & Wireless Access (Sophos + Aruba)</h3>
+
+  <p><em>Secure, role-based network architecture with centralized control and audit readiness</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    A corporate IT organization (~350 users) was operating on a flat network for wired and wireless users, causing:
+  </p>
+
+  <ul>
+    <li>Employees, contractors, and guests shared the same LAN and WiFi</li>
+    <li>No role-based access control</li>
+    <li>High risk of lateral movement and data leakage</li>
+    <li>Lack of user-level visibility or audit trail</li>
+    <li>Failed security audits due to poor access segmentation</li>
+  </ul>
+
+  <p>
+    The customer needed a zero-trust network with role-based access and centralized enforcement without VLAN complexity.
+  </p>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <ul>
+    <li>
+      <strong>Zero-Trust Segmentation Across Wired & Wireless</strong>
+      <ul>
+        <li>Sophos Firewall as central security gateway</li>
+        <li>Aruba switches provided access layer segmentation</li>
+        <li>Aruba APs delivered enterprise-grade wireless connectivity</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Role-Based Access Control</strong>
+      <ul>
+        <li>Employees: access to internal servers and internet</li>
+        <li>Contractors: limited application access</li>
+        <li>Guests: internet-only access</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Advanced Security Enforcement</strong>
+      <ul>
+        <li>Application Control for traffic visibility and control</li>
+        <li>Intrusion Prevention System (IPS) for threat protection</li>
+        <li>Web Filtering for content compliance</li>
+        <li>Strict inter-VLAN traffic control at the firewall</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Centralized Management Without VLAN Sprawl</strong>
+      <ul>
+        <li>Segmentation controlled centrally at the firewall</li>
+        <li>VLANs efficiently managed at access layer</li>
+        <li>Reduced complexity and improved operational efficiency</li>
+      </ul>
+    </li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li> Eliminated risk of lateral movement and data leakage</li>
+    <li> Strong audit compliance and user visibility</li>
+    <li> Centralized security enforcement across wired & wireless</li>
+    <li> Reduced operational complexity</li>
+    <li> Protection of critical business applications and data</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li> Zero lateral movement between user groups</li>
+    <li> Secure role-based access for employees and contractors</li>
+    <li> Guests restricted to internet-only access</li>
+    <li> Improved security posture and audit readiness</li>
+    <li> Simplified network management with centralized control</li>
+  </ul>
+
+  <hr>
+
+  <h3>Why Customers Choose Us</h3>
+
+  <ul>
+    <li>Expertise in Zero-Trust network architecture</li>
+    <li>Strong experience with Sophos + Aruba ecosystem</li>
+    <li>Focus on role-based access control and audit compliance</li>
+    <li>Practical implementation for large enterprise environments</li>
+  </ul>
+
+  <hr>
+
+  
+</div>
+
+
+
+<div class="popup" id="project24">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> High-Availability Campus Network with Seamless Roaming & Application-Aware Security (Sophos + Aruba)</h3>
+
+  <p><em>Resilient multi-floor network with seamless wireless experience and unified security</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    A multi-floor corporate campus faced severe network issues:
+  </p>
+
+  <ul>
+    <li>Frequent WiFi drops during roaming, interrupting sessions</li>
+    <li>Poor video conferencing quality during peak hours</li>
+    <li>No firewall redundancy, risking network downtime</li>
+    <li>Inconsistent security policies across wired and wireless users</li>
+  </ul>
+
+  <p>
+    The customer needed a high-performance, resilient campus network with seamless roaming and unified security.
+  </p>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <ul>
+    <li>
+      <strong>High-Availability Firewall Infrastructure</strong>
+      <ul>
+        <li>Sophos Firewall deployed in Active–Passive HA mode</li>
+        <li>Dual ISP connectivity with automatic failover</li>
+        <li>Zero downtime during firewall failures</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Seamless Wireless Roaming</strong>
+      <ul>
+        <li>Aruba Instant Access Points deployed campus-wide</li>
+        <li>Single SSID for seamless user experience</li>
+        <li>Aruba ARM & ClientMatch enabled for RF optimization and client steering</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Application-Aware Traffic Optimization</strong>
+      <ul>
+        <li>Business-critical apps (Microsoft Teams, Zoom, ERP) prioritized</li>
+        <li>General browsing traffic rate-limited to preserve bandwidth</li>
+        <li>Wireless traffic securely tunneled to Sophos Firewall</li>
+        <li>VLAN tagging applied for segmentation and control</li>
+      </ul>
+    </li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li> Eliminated WiFi drops and roaming interruptions</li>
+    <li> Ensured uninterrupted business continuity during firewall failures</li>
+    <li> Improved application performance for video meetings and cloud apps</li>
+    <li> Unified security policies across wired and wireless environments</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li> Zero downtime during firewall failover events</li>
+    <li> Seamless WiFi roaming across all floors</li>
+    <li> Stable, high-quality video conferencing during peak hours</li>
+    <li> Significant improvement in user experience and satisfaction</li>
+  </ul>
+
+  <hr>
+
+  <h3>Why Customers Choose Us</h3>
+
+  <ul>
+    <li>Expertise in Sophos + Aruba campus network deployments</li>
+    <li>Strong focus on high availability, RF optimization, and application prioritization</li>
+    <li>Enterprise-grade network design with consistent security policies</li>
+    <li>Practical, reliable solutions for large corporate environments</li>
+  </ul>
+
+  <hr>
+
+ 
+</div>
+
+
+
+
+
+
+<div class="popup" id="project25">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3>
+     Secure Guest & BYOD Network with Port Security, Full Isolation &
+    Bandwidth Control (Sophos + Aruba)
+  </h3>
+
+  <p>
+    <em>
+      Enterprise-grade Guest & BYOD access with strict isolation,
+      device-level control, and audit-ready security.
+    </em>
+  </p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    A corporate office with frequent visitors and BYOD usage faced
+    increasing security and compliance risks:
+  </p>
+
+  <ul>
+    <li>Guest, vendor, and BYOD devices shared infrastructure with corporate users</li>
+    <li>Unauthorized devices connected through unused LAN ports</li>
+    <li>Guest users could access internal LAN resources</li>
+    <li>No control over which device accessed which port</li>
+    <li>High guest bandwidth usage impacted business applications</li>
+    <li>Security audits highlighted access control gaps</li>
+  </ul>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <ul>
+    <li>
+      <strong>Secure Guest & BYOD Wireless Access</strong>
+      <ul>
+        <li>Separate SSIDs for corporate and Guest/BYOD users</li>
+        <li>Guest traffic mapped to a dedicated VLAN</li>
+        <li>Captive portal enabled for controlled onboarding</li>
+        <li>Internet-only access enforced for non-corporate users</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Wired Port Security Enforcement</strong>
+      <ul>
+        <li>MAC-based port security enabled on Aruba switches</li>
+        <li>Unused ports disabled by default</li>
+        <li>Unauthorized devices automatically blocked and logged</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Network Segmentation & Centralized Control</strong>
+      <ul>
+        <li>Dedicated VLANs for corporate and Guest/BYOD networks</li>
+        <li>All inter-VLAN traffic enforced at Sophos Firewall</li>
+        <li>Internal LAN access completely blocked for Guest & BYOD users</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Security & Bandwidth Management</strong>
+      <ul>
+        <li>Web Control, Application Control, and IPS enabled</li>
+        <li>Bandwidth prioritization for corporate traffic</li>
+        <li>Rate-limiting applied to Guest & BYOD users</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Monitoring & Audit Visibility</strong>
+      <ul>
+        <li>Centralized logging across firewall, switches, and access points</li>
+        <li>Detailed reports for audits and compliance</li>
+      </ul>
+    </li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li> Complete isolation of Guest & BYOD users</li>
+    <li> Unauthorized wired devices automatically blocked</li>
+    <li> No additional NAC appliances required</li>
+    <li> Optimized bandwidth for business-critical traffic</li>
+    <li> Improved security visibility and audit readiness</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li> Internal corporate resources fully protected</li>
+    <li> Guest & BYOD users restricted to internet-only access</li>
+    <li> MAC-based port security enforced across LAN</li>
+    <li> Stable performance even during high guest usage</li>
+    <li> Strong compliance posture with audit-ready reporting</li>
+  </ul>
+
+  <hr>
+
+  <h3>Why Customers Choose Us</h3>
+
+  <ul>
+    <li>Expertise in Sophos + Aruba integrated security architectures</li>
+    <li>Strong focus on zero-trust, segmentation, and port security</li>
+    <li>Enterprise-grade design without extra hardware cost</li>
+    <li>Proven delivery of secure and scalable access networks</li>
+  </ul>
+
+  <hr>
+
+</div>
+
+</div>
+
+
+
+
+<div class="popup-bg" id="popup-bg5">
+
+
+<div class="popup" id="project26">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> Secure IoT, CCTV & Guest Network with Switch-Level Isolation & Wireless Segmentation
+    (pfSense + Cisco Switch + UniFi APs)
+  </h3>
+
+  <p><em>Strong network isolation and zero-trust segmentation for smart office environments</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    A smart office deployed multiple <strong>IoT devices, IP CCTV cameras, and guest WiFi</strong>,
+    but all devices were part of a flat network, creating serious security risks.
+  </p>
+
+  <ul>
+    <li>IoT and CCTV devices shared the same network as employees</li>
+    <li>No isolation between guest WiFi and corporate LAN</li>
+    <li>High risk of lateral movement and internal attacks</li>
+    <li>Limited visibility and control over connected devices</li>
+    <li>Security audit identified gaps in segmentation</li>
+  </ul>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <ul>
+    <li>
+      <strong>Wired Network Isolation (Cisco Switches)</strong>
+      <ul>
+        <li>Dedicated VLANs for CCTV, IoT, Guest, and Corporate LAN</li>
+        <li>MAC address binding and port security enabled</li>
+        <li>Port isolation to block lateral communication</li>
+        <li>Unused switch ports disabled</li>
+        <li>BPDU Guard enabled to prevent rogue devices</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Wireless Segmentation (UniFi Access Points)</strong>
+      <ul>
+        <li>Separate SSIDs for Guest WiFi and IoT devices</li>
+        <li>SSID-to-VLAN mapping for traffic separation</li>
+        <li>Wireless client isolation enabled</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Centralized Security Enforcement (pfSense Firewall)</strong>
+      <ul>
+        <li>Strict firewall rules per VLAN</li>
+        <li>CCTV traffic restricted to NVR servers only</li>
+        <li>IoT devices allowed internet-only access</li>
+        <li>Guest users restricted to internet-only access</li>
+        <li>IDS/IPS enabled with centralized logging and alerts</li>
+      </ul>
+    </li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li> Complete isolation of IoT, CCTV, and Guest traffic</li>
+    <li> Reduced attack surface across the network</li>
+    <li> Centralized visibility and security enforcement</li>
+    <li> No additional firewall or NAC hardware required</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li> IoT and CCTV fully isolated from corporate LAN</li>
+    <li> Guest users blocked from internal resources</li>
+    <li> Lateral movement risks eliminated</li>
+    <li> Improved security monitoring and audit readiness</li>
+  </ul>
+
+  <hr>
+
+  <h3>Why Customers Choose Us</h3>
+
+  <ul>
+    <li>Deep expertise in pfSense, Cisco, and UniFi integrations</li>
+    <li>Strong focus on segmentation and zero-trust design</li>
+    <li>Cost-effective security without unnecessary hardware</li>
+    <li>Proven experience delivering audit-ready smart office networks</li>
+  </ul>
+
+  <hr>
+
+  
+</div>
+
+
+
+<div class="popup" id="project27">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> Secure IoT, CCTV & Guest Network with Full Segmentation
+    (pfSense Firewall + Managed Switches + Wireless APs)
+  </h3>
+
+  <p><em>Strong isolation and centralized security for smart office environments</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    The organization deployed multiple <strong>IoT devices, CCTV cameras, and guest WiFi</strong>,
+    but all devices were part of a flat network, increasing security risks.
+  </p>
+
+  <ul>
+    <li>IoT and CCTV devices shared the same LAN as employees</li>
+    <li>No separation between guest users and internal systems</li>
+    <li>High risk of lateral movement and internal attacks</li>
+    <li>Limited visibility and access control</li>
+  </ul>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <ul>
+    <li>
+      <strong>Network Segmentation & Isolation</strong>
+      <ul>
+        <li>Separate VLANs for Corporate, IoT, CCTV, and Guest networks</li>
+        <li>Strict inter-VLAN firewall rules enforced at pfSense</li>
+        <li>Internal LAN access blocked for IoT and Guest users</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Switch-Level Security</strong>
+      <ul>
+        <li>Port security and MAC-based control enabled</li>
+        <li>Unused switch ports disabled</li>
+        <li>Port isolation to prevent device-to-device communication</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Wireless Segmentation</strong>
+      <ul>
+        <li>Separate SSIDs for Guest and IoT devices</li>
+        <li>SSID-to-VLAN mapping for traffic separation</li>
+        <li>Wireless client isolation enabled</li>
+      </ul>
+    </li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li> Complete isolation of IoT, CCTV, and Guest traffic</li>
+    <li> Reduced attack surface across the network</li>
+    <li> Centralized security control and monitoring</li>
+    <li> Improved compliance and audit readiness</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li> Corporate LAN fully protected</li>
+    <li> Guest users restricted to internet-only access</li>
+    <li> CCTV traffic securely limited to NVR systems</li>
+    <li> Improved visibility and network control</li>
+  </ul>
+
+  <hr>
+
+  <h3>Why Customers Choose Us</h3>
+
+  <ul>
+    <li>Strong expertise in segmented network design</li>
+    <li>Zero-trust approach for IoT and guest environments</li>
+    <li>Cost-effective security without extra hardware</li>
+    <li>Proven delivery of secure smart office networks</li>
+  </ul>
+
+  <hr>
+
+  
+</div>
+
+
+<div class="popup" id="project28">
+  <button class="close-btn" onclick="closePopup()">Close</button>
+
+  <h3> High-Density Campus WiFi with Switch-Level QoS & Traffic Optimization
+    (pfSense Firewall + Cisco Switch + UniFi Access Points)
+  </h3>
+
+  <p><em>Stable, predictable WiFi performance for high-user-density environments</em></p>
+
+  <hr>
+
+  <h3>Problem Statement</h3>
+
+  <p>
+    A corporate campus and training center faced severe WiFi performance issues
+    during peak usage hours.
+  </p>
+
+  <ul>
+    <li>Frequent WiFi drops as user density increased</li>
+    <li>Poor video conferencing during meetings and training</li>
+    <li>No prioritization for business-critical applications</li>
+    <li>Inconsistent user experience across floors</li>
+  </ul>
+
+  <p>
+    The customer needed a high-density, performance-optimized campus WiFi
+    solution with predictable application behavior.
+  </p>
+
+  <hr>
+
+  <h3>Solution Architecture</h3>
+
+  <ul>
+    <li>
+      <strong>High-Density Wireless Optimization</strong>
+      <ul>
+        <li>UniFi access points deployed based on site survey</li>
+        <li>Single SSID architecture across the campus</li>
+        <li>5 GHz band steering for higher throughput</li>
+        <li>Client load balancing and minimum RSSI enforcement</li>
+        <li>Fast roaming enabled for seamless mobility</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Switch-Level Traffic Control</strong>
+      <ul>
+        <li>Cisco switches providing stable PoE to access points</li>
+        <li>End-to-end VLAN tagging from APs to firewall</li>
+        <li>QoS trust and traffic classification at access layer</li>
+        <li>Storm control and loop prevention enabled</li>
+      </ul>
+    </li>
+
+    <li>
+      <strong>Application-Aware Traffic Optimization</strong>
+      <ul>
+        <li>Centralized traffic shaping on pfSense firewall</li>
+        <li>High priority for video conferencing (Teams, Zoom)</li>
+        <li>Medium priority for ERP and cloud applications</li>
+        <li>Low priority for guest and general browsing traffic</li>
+        <li>Dual-WAN internet with automatic failover</li>
+      </ul>
+    </li>
+  </ul>
+
+  <hr>
+
+  <h3>Business Impact</h3>
+
+  <ul>
+    <li> Stable WiFi performance in high-density environments</li>
+    <li> Improved quality for video meetings and training</li>
+    <li> Clear prioritization for business-critical applications</li>
+    <li> Controlled guest traffic without impacting users</li>
+  </ul>
+
+  <hr>
+
+  <h3>Final Outcome</h3>
+
+  <ul>
+    <li> Reliable WiFi performance during peak hours</li>
+    <li> Seamless roaming across all floors</li>
+    <li> High-quality video conferencing and training sessions</li>
+    <li> Consistent and predictable user experience</li>
+  </ul>
+
+  <hr>
+
+  <h3>Why Customers Choose Us</h3>
+
+  <ul>
+    <li>Expertise in high-density campus WiFi design</li>
+    <li>Strong integration of pfSense, Cisco, and UniFi</li>
+    <li>Focus on application-aware performance optimization</li>
+    <li>Scalable and cost-effective network designs</li>
+  </ul>
+
+  <hr>
+
+  
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+</div>  
+  
+  
+ <script>
+  function openPopup(popupId) {
+    // Hide all popup backgrounds
+    document.querySelectorAll('[id^="popup-bg"]')
+      .forEach(bg => bg.style.display = "none");
+
+    // Hide all popups
+    document.querySelectorAll(".popup")
+      .forEach(p => p.style.display = "none");
+
+    // Decide which popup background to show
+    const projectNumber = parseInt(popupId.replace("project", ""), 10);
+
+    let bgId;
+    if (projectNumber >= 1 && projectNumber <= 7) {
+      bgId = "popup-bg";
+    } else if (projectNumber >= 8 && projectNumber <= 17) {
+      bgId = "popup-bg2";
+    } else if (projectNumber >= 18 && projectNumber <= 22) {
+      bgId = "popup-bg3";
+    } else if (projectNumber >= 23 && projectNumber <= 25) {
+      bgId = "popup-bg4";
+    } else if (projectNumber >= 26 && projectNumber <= 28) {
+      bgId = "popup-bg5";
+    } else {
+      bgId = "popup-bg6"; // future use
+    }
+
+    // Show selected background + popup
+    document.getElementById(bgId).style.display = "flex";
+    document.getElementById(popupId).style.display = "block";
+  }
+
+  function closePopup() {
+    document.querySelectorAll('[id^="popup-bg"]')
+      .forEach(bg => bg.style.display = "none");
+  }
+
+  // Click outside to close
+  document.querySelectorAll('[id^="popup-bg"]').forEach(bg => {
+    bg.addEventListener("click", function (e) {
+      if (e.target === this) closePopup();
+    });
+  });
+</script>
+
+
+
+</body>
+</html>
+

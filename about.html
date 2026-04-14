@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Me | Seeninetsecurity</title>
+
+  <link rel="icon" href="./assets/oslogo.png">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* ===== GLOBAL ===== */
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f7f9fb;
+      color: #000;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 24px;
+    }
+
+
+
+
+
+/* TITLE */
+.cert-title {
+  font-family: 'Courier New', monospace;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* CERT CARD */
+.cert-block {
+  background: #111;
+  color: #ddd;
+  padding: 18px 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Courier New', monospace;
+}
+
+/* BUTTON */
+.cert-block button {
+  background: #2d6cdf;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cert-block button:hover {
+  background: #1e4fbf;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+  top: 0;
+  left: 0;
+}
+
+.modal img {
+  display: block;
+  margin: auto;
+  margin-top: 60px;
+  max-width: 80%;
+  max-height: 80%;
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  font-size: 30px;
+  color: #fff;
+  cursor: pointer;
+}
+
+
+
+
+.btn {
+  display: inline-block;
+  padding: 16px 40px;   /* 🔥 Increase size */
+  font-size: 18px;      /* 🔥 Bigger text */
+  font-family: Arial, sans-serif;
+  border-radius: 8px;   /* Slightly bigger */
+  cursor: pointer;
+  border: none;
+  margin-right: 12px;
+  font-weight: 600;
+}
+
+
+
+.btn-large {
+  padding: 18px 45px;
+  font-size: 20px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+
+
+.btn-large:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* REMOVE LINK STYLE */
+a {
+  text-decoration: none;
+}
+
+/* BUTTON BASE */
+.btn {
+  display: inline-block;
+  padding: 8px 18px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  margin-right: 10px;
+}
+
+/* GREEN BUTTON */
+.btn-green {
+  background-color: #2e7d32;
+  color: white;
+}
+
+.btn-green:hover {
+  background-color: #256628;
+}
+
+/* DARK BUTTON */
+.btn-dark {
+  background-color: #333;
+  color: white;
+}
+
+.btn-dark:hover {
+  background-color: #000;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+    /* ===== NAVBAR (SAME AS CONTACT) ===== */
+    .custom-navbar {
+      background: #fff;
+      border-bottom: 1px solid #eaeaea;
+    }
+
+    .custom-navbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+    }
+
+    .custom-logo {
+      font-weight: 800;
+      font-size: 16px;
+      color: #5a3a1a;
+    }
+
+    .custom-nav {
+      display: flex;
+      gap: 36px;
+    }
+
+    .custom-nav a {
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 700;
+      color: #000;
+      position: relative;
+      padding-bottom: 6px;
+    }
+
+    .custom-nav a:hover,
+    .custom-nav a.active {
+      color: #2e7d32;
+    }
+
+    /* ===== PAGE WRAPPER ===== */
+    .page-wrapper {
+      padding-top: 50px;
+      padding-bottom: 90px;
+    }
+
+    /* ===== BANNER (IMAGE ONLY) ===== */
+    
+    .page-banner {
+      height: 260px;
+      border-radius: 16px;
+      background: url("./images/homepage.png") center / cover no-repeat;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      margin-bottom: 70px;
+    }
+    
+
+    /* ===== CONTENT CARD ===== */
+    .content-card {
+      max-width: 1000px;
+      margin: auto;
+      background: #fff;
+      padding: 50px;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 30px;
+      color: #2e7d32;
+    }
+
+    /* ===== OUR FOCUS ===== */
+    .focus-items {
+      display: grid;
+      gap: 18px;
+      margin-bottom: 50px;
+    }
+
+    .focus-item {
+      display: flex;
+      gap: 14px;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .focus-item i {
+      font-size: 22px;
+      min-width: 28px;
+      color: #000;
+      margin-top: 3px;
+    }
+
+    /* ===== WHY CHOOSE US ===== */
+    .choose-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .choose-card {
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .choose-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .choose-card i {
+      font-size: 28px;
+      margin-bottom: 15px;
+      color: #2e7d32;
+    }
+
+    .choose-card h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .choose-card p,
+    .choose-card ul {
+      font-size: 14px;
+    }
+
+    .choose-card ul {
+      padding-left: 18px;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .content-card {
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="custom-navbar">
+    <div class="container">
+      <div class="custom-logo">              </div>
+      <nav class="custom-nav">
+        <a href="./index.html">@Home</a>
+        <a href="./works.html">@Projects</a>
+        <a href="./about.html" class="active">@About Me</a>
+        <a href="./contact.html">@Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE -->
+  <div class="page-wrapper">
+
+    <!-- BANNER -->
+    <div class="container">
+      <div class="page-banner"></div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="container">
+      <div class="content-card">
+
+     
+
+
+
+
+<div class="about-container">
+
+  <h2 class="section-title">About Me</h2>
+
+  <p>
+    I am a Senior Network Engineer specializing in Firewall and Network Security with over 2+ years of experience 
+    in designing and managing secure, reliable, and scalable enterprise network solutions.
+  </p>
+
+  <h2 class="section-title">My Journey</h2>
+  <p>
+    I started my career as a Network Engineer in the Firewall domain, where I worked on configuring and deploying 
+    secure network solutions across enterprise environments. Through consistent performance, problem-solving ability, 
+    and technical expertise, I was promoted to Senior Network Engineer, where I now lead firewall-related implementations 
+    and support critical network operations.
+  </p>
+
+  <p>
+    I have had the opportunity to work on mission-critical environments, including ISRO network infrastructures, 
+    where stability, security, and uptime are top priorities.
+  </p>
+
+  <h2 class="section-title">Real-World Experience</h2>
+  <p>
+    I have hands-on experience in managing large-scale, multi-location networks, ensuring secure communication 
+    and consistent performance across all sites.
+  </p>
+
+  <ul>
+    <li>Managing firewall and VPN configurations across 32+ locations</li>
+    <li>Supporting enterprise clients like ISRO, Juspay, and Vellammal</li>
+    <li>Handling critical incidents and L2/L3 escalations</li>
+    <li>Executing firmware upgrades with minimal downtime</li>
+  </ul>
+
+  <h2 class="section-title">My Approach</h2>
+  <p>
+    I believe in a practical, problem-solving approach to networking. Instead of just configuring devices, I focus 
+    on understanding the root cause of issues and delivering solutions that are:
+  </p>
+
+  <ul>
+    <li>Secure</li>
+    <li>Scalable</li>
+    <li>Efficient</li>
+    <li>Easy to maintain</li>
+  </ul>
+
+  <p>
+    I am comfortable working in high-pressure environments, ensuring quick resolution of issues while maintaining 
+    network stability and security.
+  </p>
+
+ 
+
+
+        
+        
+        
+
+        <h2>Certifications</h2>
+
+<div class="cert-block">
+  <span>Basics of Computer Networking</span>
+  <button onclick="openCert('cert1.jpg')">View Certificate</button>
+</div>
+
+<div class="cert-block">
+  <span>CCNA Network Fundamentals</span>
+  <button onclick="openCert('cert2.jpg')">View Certificate</button>
+</div>
+
+<div class="cert-block">
+  <span>Fortinet NSE Fundamentals & Associate</span>
+  <button onclick="openCert('cert3.jpg')">View Certificate</button>
+</div>
+
+<div class="cert-block">
+  <span>Basics of HTML, CSS and Javascript</span>
+  <button onclick="openCert('cert4.jpg')">View Certificate</button>
+</div>
+
+<div class="cert-block">
+  <span>Basics of Linux</span>
+  <button onclick="openCert('cert5.jpg')">View Certificate</button>
+</div>
+
+
+
+
+
+
+ <h2 class="section-title">Career Focus</h2>
+  <p>
+    I am currently looking for opportunities in Network Engineering, Network security Engineering and Security related work,
+    where I can contribute my expertise in building secure and scalable network infrastructures.
+  </p>
+    
+  
+<p style="text-align:center; margin-top: 30px;">
+  <a href="assets/resume/seenivasan.pdf" class="btn btn-green btn-large" download>
+    Download CV
+  </a>
+
+  <a href="./contact.html" class="btn btn-green btn-large">
+    Contact Me
+  </a>
+</p>
+  
+
+</div>
+
+
+        
+
+<!-- MODAL -->
+<div id="certModal" class="modal">
+  <span class="close" onclick="closeCert()">×</span>
+  <img id="certImage">
+</div>
+
+      </div>
+    </div>
+
+  </div>
+  
+  
+  // Certificate popup
+   
+<script>
+   
+   function openCert(imageSrc) {
+    document.getElementById("certModal").style.display = "block";
+    document.getElementById("certImage").src = imageSrc;
+}
+
+function closeCert() {
+    document.getElementById("certModal").style.display = "none";
+}
+
+function toggleCerts() {
+    const section = document.getElementById("certSection");
+    if (section.style.display === "none") {
+        section.style.display = "block";
+    } else {
+        section.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
+

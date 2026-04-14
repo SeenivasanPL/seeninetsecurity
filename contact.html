@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Seeninetsecurity</title>
+
+  <link rel="icon" href="./assets/oslogo.png">
+
+  <style>
+    /* ===== GLOBAL ===== */
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f7f9fb;
+      color: #000;
+    }
+    
+    
+    #contact {
+  padding: 60px 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+.contact-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+#contact h2 {
+  color: green;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+.contact-intro {
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.contact-details p {
+  margin: 8px 0;
+}
+
+.contact-details a {
+  color: green;
+  text-decoration: none;
+}
+
+.contact-details a:hover {
+  text-decoration: underline;
+}
+
+.contact-form {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.contact-form textarea {
+  resize: none;
+  height: 100px;
+}
+
+.contact-form button {
+  background-color: brown;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: #8b0000;
+}
+
+.contact-footer {
+  margin-top: 25px;
+  font-weight: bold;
+}
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 24px;
+    }
+
+    /* ===== NAVBAR ===== */
+    .custom-navbar {
+      background: #fff;
+      border-bottom: 1px solid #eaeaea;
+    }
+
+    .custom-navbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+    }
+
+    .custom-logo {
+      font-weight: 800;
+      font-size: 16px;
+      color: #5a3a1a;
+    }
+
+    .custom-nav {
+      display: flex;
+      gap: 36px;
+    }
+
+    .custom-nav a {
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 700;
+      color: #000;
+      position: relative;
+      padding-bottom: 6px;
+    }
+
+    /* GREEN HOVER LINE (RESTORED) */
+
+    .custom-nav a:hover,
+    .custom-nav a.active {
+      color: #2e7d32;
+    }
+
+    /* ===== PAGE WRAPPER ===== */
+    .contact-page-wrapper {
+      padding-top: 50px;
+      padding-bottom: 90px;
+    }
+
+    /* ===== CONTACT BANNER (IMAGE ONLY) ===== */
+    
+    .contact-banner {
+      background: url("homepage.png") center / cover no-repeat;
+      border-radius: 16px;
+      height: 260px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      margin-bottom: 30px;
+    }
+    
+
+    /* ===== CONTACT CARD ===== */
+    .contact-card {
+      max-width: 1000px;
+      margin: auto;
+      background: #fff;
+      padding: 50px;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 40px;
+    }
+
+    .contact-card input,
+    .contact-card textarea {
+      width: 100%;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .contact-card textarea {
+      resize: vertical;
+    }
+
+    .contact-card button {
+      padding: 12px 32px;
+      font-size: 14px;
+      font-weight: 700;
+      border: none;
+      border-radius: 6px;
+      background: #2e7d32;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    /* ===== CONTACT INFO ===== */
+    .contact-info h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .contact-info ul {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 24px;
+    }
+
+    .contact-info li {
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    .contact-info a {
+      display: inline-block;
+      margin-right: 14px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #2e7d32;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .contact-card {
+        grid-template-columns: 1fr;
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="custom-navbar">
+    <div class="container">
+      <div class="custom-logo">        </div>
+      <nav class="custom-nav">
+        <a href="./index.html">@Home</a>
+        <a href="./works.html">@Projects</a>
+        <a href="./about.html">@About Me</a>
+        <a href="./contact.html" class="active">@Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE -->
+  <div class="contact-page-wrapper">
+
+    <!-- BANNER (IMAGE ONLY, NO TEXT) -->
+    <div class="container">
+      <div class="contact-banner"></div>
+    </div>
+
+    <!-- CONTACT CARD -->
+   <section id="contact">
+  <div class="contact-container">
+<h2>Get in Touch</h2>
+
+    <p class="contact-intro">
+      I’m open to opportunities in Network Engineer, Network security Engineer and Networking related work.
+      Feel free to reach out for any relevant roles or technical discussions.
+    </p>
+
+    <div class="contact-details">
+      <p><strong>Email:</strong> 
+        <a href="mailto:seeninet23@gmail.com">seeninet23@gmail.com</a>
+      </p>
+
+      <p><strong>Phone:</strong> 
+        <a href="tel:+918940912622">+91 8940912622</a>
+      </p>
+
+      <p><strong>Location:</strong> Bangalore, India</p>
+
+      <p><strong>LinkedIn:</strong> 
+        <a href="https://www.linkedin.com/in/seenivasan-p-l-3a4b9a278/" target="_blank">
+          View Profile
+        </a>
+      </p>
+    </div>
+
+   <form action="https://formsubmit.co/seeninet23@gmail.com" method="POST" class="contact-form">
+  
+  <input type="text" name="name" placeholder="Your Name" required>
+  
+  <input type="email" name="email" placeholder="Your Email" required>
+  
+  <textarea name="message" placeholder="Your Message" required></textarea>
+
+  <button type="submit">Send Message</button>
+
+</form>
+
+    <p class="contact-footer">
+      Let’s connect and discuss how I can contribute to your organization’s network and security infrastructure.
+    </p>
+
+  </div>
+</section>
+  </div>
+
+</body>
+</html>
+
